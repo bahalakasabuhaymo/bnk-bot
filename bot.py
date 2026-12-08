@@ -18,6 +18,8 @@ os.environ.setdefault("BNK_HOME", "/tmp/bnk_home")     # cache, log, config
 
 import collections
 import contextlib
+import html
+import json
 import re
 import shutil
 import sys
@@ -50,12 +52,23 @@ ANSI = re.compile(r"\033\[[0-9;]*m")
 
 HELP = (
     "BNK Studio bot\n\n"
-    "/swap <hero> <source skin> <target skins>\n"
-    "   e.g.  /swap 47 1 7 8 9\n\n"
-    "/version <x.y>  set game version (e.g. 1250.1)\n"
+    "Send:  hero  source  targets\n"
+    "e.g.   47 1 7 8 9\n\n"
+    "/menu  main menu\n"
+    "/version <x.y>  set game version\n"
     "/settings  ·  /toggle <option>\n"
     "/log  ·  /clearcache"
 )
+
+COMMANDS = [("menu", "Main menu"), ("swap", "Swap: hero source targets"), ("settings", "Options"),
+            ("version", "Set game version"), ("log", "Last run log"), ("clearcache", "Wipe cache"),
+            ("help", "Help")]
+
+BACK = [[{"text": "⬅️ Back", "callback_data": "menu"}]]
+
+
+def setup_commands():
+    tg("setMyCommands", {"commands": json.dumps([{"command": c, "description": d} for c, d in COMMANDS])})
 
 
 def log(*a):
@@ -71,13 +84,23 @@ def tg(method, data=None, files=None, timeout=60):
         return {}
 
 
-def say(chat, text):
-    return tg("sendMessage", {"chat_id": chat, "text": text[:4000]})
+def _extra(markup, as_html):
+    d = {}
+    if as_html:
+        d["parse_mode"] = "HTML"
+    if markup:
+        d["reply_markup"] = json.dumps(markup)
+    return d
 
 
-def edit(chat, mid, text):
+def say(chat, text, markup=None, as_html=False):
+    return tg("sendMessage", {"chat_id": chat, "text": text[:4000], **_extra(markup, as_html)})
+
+
+def edit(chat, mid, text, markup=None, as_html=False):
     if mid:
-        tg("editMessageText", {"chat_id": chat, "message_id": mid, "text": text[:4000]})
+        tg("editMessageText", {"chat_id": chat, "message_id": mid, "text": text[:4000],
+                               **_extra(markup, as_html)})
 
 
 def send_file(chat, path, caption=""):
@@ -213,13 +236,93 @@ def _run_job(chat, cfg, hero, src_skin, tgt_skins):
     for r in summary:
         mark = "❌" if r["failure"] else ("✅" if r["files"] else "⚠️")
         lines.append(f"{mark} {r['target']}: {r['files']} banks · {bnk.human(r['size'])}")
-    edit(chat, mid, f"Done in {bnk.fmt_time(time.time() - started)}\n" + "\n".join(lines))
+    edit(chat, mid, f"🎉 Done in {bnk.fmt_time(time.time() - started)}\n" + "\n".join(lines),
+         [[{"text": "🏠 Menu", "callback_data": "menu"}]])
 
     for r in summary:
         if r["files"]:
             for path in zip_parts(r["target"]):
                 send_file(chat, path, f"skin {r['target']}")
     shutil.rmtree(bnk.OUTPUT_DIR, ignore_errors=True)
+
+
+# ── menus ────────────────────────────────────────────────────────────────────
+def page_main():
+    ver = html.escape(current_cfg().get("version") or "not set")
+    busy = "  ·  🟠 job running" if JOB_LOCK.locked() else ""
+    text = (f"🎧 <b>BNK Studio</b>\nSwap hero sound banks between skins.\n\n"
+            f"Game version: <code>{ver}</code>{busy}")
+    kb = [[{"text": "🔁 New swap", "callback_data": "swap"}],
+          [{"text": "⚙️ Settings", "callback_data": "settings"}, {"text": "📜 Last log", "callback_data": "log"}],
+          [{"text": "🧹 Clear cache", "callback_data": "clear"}, {"text": "❓ Help", "callback_data": "help"}]]
+    return text, kb
+
+
+def page_swap():
+    text = ("🔁 <b>New swap</b>\n\nSend me one message:\n<code>hero source targets</code>\n\n"
+            "Example: <code>47 1 7 8 9</code>\n= hero 47, copy skin 1 onto skins 7, 8 and 9\n\n"
+            f"Hero 1–999 · skins 1–99 · up to {MAX_TARGETS} targets")
+    return text, BACK
+
+
+def page_settings():
+    cfg = current_cfg()
+    text = ("⚙️ <b>Settings</b>\nTap an option to turn it on or off.\n\n"
+            f"Game version: <code>{html.escape(cfg.get('version') or 'not set')}</code>")
+    kb, row = [], []
+    for key, label in OPTIONS.items():
+        on = cfg.get(key, bnk.DEFAULTS[key])
+        row.append({"text": f"{'✅' if on else '❌'} {label.capitalize()}", "callback_data": f"t:{key}"})
+        if len(row) == 2:
+            kb.append(row)
+            row = []
+    if row:
+        kb.append(row)
+    kb.append([{"text": "🏷 Change version", "callback_data": "version"}])
+    kb.append(BACK[0])
+    return text, kb
+
+
+def page_version():
+    text = ("🏷 <b>Game version</b>\n\nSend:\n<code>/version 1250.1</code>\n\n"
+            "On GitHub the permanent place is Settings → Variables → GAME_VERSION.")
+    return text, [[{"text": "⬅️ Back", "callback_data": "settings"}]]
+
+
+def page_help():
+    return html.escape(HELP), BACK
+
+
+PAGES = {"menu": page_main, "swap": page_swap, "settings": page_settings,
+         "version": page_version, "help": page_help}
+
+
+def handle_callback(cq):
+    tg("answerCallbackQuery", {"callback_query_id": cq.get("id")})
+    msg = cq.get("message") or {}
+    chat = (msg.get("chat") or {}).get("id")
+    mid = msg.get("message_id")
+    if (cq.get("from") or {}).get("id") not in ALLOWED or chat is None:
+        return
+    data = cq.get("data", "")
+    if data.startswith("t:") and data[2:] in OPTIONS:
+        cfg = bnk.load_config()
+        key = data[2:]
+        cfg[key] = not cfg.get(key, bnk.DEFAULTS[key])
+        bnk.save_config(cfg)
+        data = "settings"
+    if data in PAGES:
+        text, kb = PAGES[data]()
+        edit(chat, mid, text, kb, as_html=True)
+    elif data == "log":
+        handle(chat, "/log")
+    elif data == "clear":
+        handle(chat, "/clearcache")
+
+
+def show_menu(chat):
+    text, kb = page_main()
+    say(chat, text, kb, as_html=True)
 
 
 # ── commands ─────────────────────────────────────────────────────────────────
@@ -271,7 +374,14 @@ def handle(chat, text):
     parts = text.split()
     cmd = parts[0].split("@")[0].lower()
     args = parts[1:]
-    if cmd in ("/start", "/help"):
+    if not text.startswith("/"):                      # "47 1 7 8 9" works without a command
+        nums = [t for t in re.split(r"[,\s;]+", text) if t]
+        if len(nums) >= 3 and all(t.isdigit() for t in nums):
+            return cmd_swap(chat, nums)
+        return show_menu(chat)
+    if cmd in ("/start", "/menu"):
+        show_menu(chat)
+    elif cmd == "/help":
         say(chat, HELP)
     elif cmd == "/swap":
         cmd_swap(chat, args)
@@ -307,7 +417,7 @@ def handle(chat, text):
                 shutil.rmtree(path, ignore_errors=True) if os.path.isdir(path) else bnk._silent_remove(path)
             say(chat, "Cache cleared.")
     else:
-        say(chat, HELP)
+        show_menu(chat)
 
 
 # ── webhook ──────────────────────────────────────────────────────────────────
@@ -321,6 +431,12 @@ def process_update(upd):
     if uid in SEEN:
         return
     SEEN.append(uid)
+    if upd.get("callback_query"):
+        try:
+            handle_callback(upd["callback_query"])
+        except Exception:
+            log(traceback.format_exc())
+        return
     msg = upd.get("message") or {}
     text = (msg.get("text") or "").strip()
     chat = (msg.get("chat") or {}).get("id")
@@ -348,6 +464,7 @@ def webhook():
 def poll():
     """Long-polling mode (Termux / any machine): no public URL needed."""
     tg("deleteWebhook")
+    setup_commands()
     log("polling...")
     offset = None
     while True:
@@ -362,6 +479,7 @@ def poll():
 def once():
     """Handle whatever is waiting, finish any job, then exit (for scheduled runners like GitHub Actions)."""
     tg("deleteWebhook")
+    setup_commands()
     res = tg("getUpdates", {"timeout": 0})
     updates = res.get("result", [])
     if updates:                                    # confirm first: a crash never re-runs a job
