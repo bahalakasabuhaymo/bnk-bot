@@ -159,9 +159,9 @@ def zip_parts(target):
 
 
 # ── the job ──────────────────────────────────────────────────────────────────
-def run_job(chat, cfg, hero, src_skin, tgt_skins):
+def run_job(chat, cfg, hero, src_skin, tgt_skins, mid=None):
     try:
-        _run_job(chat, cfg, hero, src_skin, tgt_skins)
+        _run_job(chat, cfg, hero, src_skin, tgt_skins, mid)
     except Exception:
         log(traceback.format_exc())
         say(chat, "Unexpected error while running the job. Try /log.")
@@ -169,11 +169,14 @@ def run_job(chat, cfg, hero, src_skin, tgt_skins):
         JOB_LOCK.release()
 
 
-def _run_job(chat, cfg, hero, src_skin, tgt_skins):
+def _run_job(chat, cfg, hero, src_skin, tgt_skins, mid=None):
     source = bnk.make_code(hero, src_skin)
     targets = [bnk.make_code(hero, s) for s in tgt_skins]
-    res = say(chat, f"⏳ Starting\nsource {source} → {', '.join(targets)}")
-    mid = (res.get("result") or {}).get("message_id")
+    head = f"⏳ Starting\nsource {source} → {', '.join(targets)}"
+    if mid:
+        edit(chat, mid, head)
+    else:
+        mid = (say(chat, head).get("result") or {}).get("message_id")
 
     tee = Tee()
     stop = threading.Event()
@@ -476,6 +479,35 @@ def poll():
             time.sleep(3)
 
 
+def job():
+    """One swap, described by JOB_* environment variables (started by the Worker via GitHub Actions)."""
+    chat = int(os.environ["JOB_CHAT"])
+    mid = int(os.environ.get("JOB_MSG") or 0) or None
+    back = [[{"text": "🏠 Menu", "callback_data": "menu"}]]
+    try:
+        hero = int(os.environ["JOB_HERO"])
+        src = bnk.parse_skins(os.environ["JOB_SOURCE"], single=True)[0]
+        tgts = [x for x in bnk.parse_skins(os.environ["JOB_TARGETS"]) if x != src][:MAX_TARGETS]
+        bnk.make_code(hero, src)
+        for x in tgts:
+            bnk.make_code(hero, x)
+        cfg = bnk.load_config()
+        cfg["version"] = os.environ.get("JOB_VERSION") or DEFAULT_VERSION
+        opts = json.loads(os.environ.get("JOB_OPTIONS") or "{}")
+        for key in OPTIONS:
+            if key in opts:
+                cfg[key] = bool(opts[key])
+        if not cfg["version"]:
+            raise ValueError("no game version set")
+        if not bnk.HAS_UNITYPY:
+            raise ValueError("UnityPy is not installed")
+    except Exception as exc:
+        edit(chat, mid, f"❌ Bad job: {exc}", back)
+        raise SystemExit(1)
+    JOB_LOCK.acquire()
+    run_job(chat, cfg, hero, src, tgts, mid)
+
+
 def once():
     """Handle whatever is waiting, finish any job, then exit (for scheduled runners like GitHub Actions)."""
     tg("deleteWebhook")
@@ -492,7 +524,9 @@ def once():
 
 
 if __name__ == "__main__":
-    if "once" in sys.argv:
+    if "job" in sys.argv:
+        job()
+    elif "once" in sys.argv:
         once()
     elif "poll" in sys.argv:
         poll()
