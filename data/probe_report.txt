@@ -1,0 +1,330 @@
+version 1258.1
+135 heroes, 1171 skins
+
+##### GameResAlternative.unity3d   file 780,252 bytes   1270 objects
+types: TextAsset=1269, AssetBundle=1
+container paths: 1269; first 40:
+   assets/ab/gameresalternative1546.bytes
+   assets/ab/gameresalternative1373.bytes
+   assets/ab/gameresalternative1144.bytes
+   assets/ab/gameresalternative1296.bytes
+   assets/ab/gameresalternative1763.bytes
+   assets/ab/gameresalternative1757.bytes
+   assets/ab/gameresalternative2114.bytes
+   assets/ab/gameresalternative110011.bytes
+   assets/ab/gameresalternative103410.bytes
+   assets/ab/gameresalternative1613.bytes
+   assets/ab/gameresalternative615341.bytes
+   assets/ab/gameresalternative2284.bytes
+   assets/ab/gameresalternative1026.bytes
+   assets/ab/gameresalternative1245.bytes
+   assets/ab/gameresalternative1463.bytes
+   assets/ab/gameresalternative1455.bytes
+   assets/ab/gameresalternative101813.bytes
+   assets/ab/gameresalternative102513.bytes
+   assets/ab/gameresalternative1504.bytes
+   assets/ab/gameresalternative1443.bytes
+   assets/ab/gameresalternative1215.bytes
+   assets/ab/gameresalternative615951.bytes
+   assets/ab/gameresalternative1137.bytes
+   assets/ab/gameresalternative1703.bytes
+   assets/ab/gameresalternative1312.bytes
+   assets/ab/gameresalternative14005.bytes
+   assets/ab/gameresalternative1537.bytes
+   assets/ab/gameresalternative621542.bytes
+   assets/ab/gameresalternative108411.bytes
+   assets/ab/gameresalternative616241.bytes
+   assets/ab/gameresalternative61052121.bytes
+   assets/ab/gameresalternative1265.bytes
+   assets/ab/gameresalternative2059.bytes
+   assets/ab/gameresalternative2056.bytes
+   assets/ab/gameresalternative106110.bytes
+   assets/ab/gameresalternative108911.bytes
+   assets/ab/gameresalternative1155.bytes
+   assets/ab/gameresalternative2025.bytes
+   assets/ab/gameresalternative100115.bytes
+   assets/ab/gameresalternative619631.bytes
+-- largest 60 objects (type, name, bytes):
+   TextAsset         213,240  GameResAlternative0
+   AssetBundle        96,792  assets/streamingassets/document/android/gameresalternative.unity3d
+   TextAsset           9,476  GameResAlternative2273
+   TextAsset           7,752  GameResAlternative1955
+   TextAsset           7,144  GameResAlternative622742
+   TextAsset           7,144  GameResAlternative622741
+   TextAsset           7,088  GameResAlternative2274
+   TextAsset           6,788  GameResAlternative620551
+   TextAsset           6,456  GameResAlternative2056
+   TextAsset           6,412  GameResAlternative110510
+   TextAsset           6,312  GameResAlternative2263
+   TextAsset           6,180  GameResAlternative2059
+   TextAsset           6,180  GameResAlternative2058
+   TextAsset           6,124  GameResAlternative1968
+   TextAsset           6,064  GameResAlternative1966
+   TextAsset           6,056  GameResAlternative1967
+   TextAsset           6,040  GameResAlternative2055
+   TextAsset           5,968  GameResAlternative1695
+   TextAsset           5,952  GameResAlternative619571
+   TextAsset           5,884  GameResAlternative106312
+   TextAsset           5,624  GameResAlternative1958
+   TextAsset           5,524  GameResAlternative1969
+   TextAsset           5,464  GameResAlternative2136
+   TextAsset           5,456  GameResAlternative1957
+   TextAsset           5,456  GameResAlternative1956
+   TextAsset           5,424  GameResAlternative2134
+   TextAsset           5,352  GameResAlternative2137
+   TextAsset           5,332  GameResAlternative102210
+   TextAsset           5,300  GameResAlternative100311
+   TextAsset           5,292  GameResAlternative106311
+   TextAsset           5,272  GameResAlternative102214
+   TextAsset           5,212  GameResAlternative2167
+   TextAsset           5,188  GameResAlternative1954
+   TextAsset           5,188  GameResAlternative1945
+   TextAsset           5,184  GameResAlternative1503
+   TextAsset           5,116  GameResAlternative2169
+   TextAsset           5,088  GameResAlternative1504
+   TextAsset           5,064  GameResAlternative2163
+   TextAsset           5,056  GameResAlternative2174
+   TextAsset           5,056  GameResAlternative2214
+   TextAsset           5,000  GameResAlternative101812
+   TextAsset           4,972  GameResAlternative1258
+   TextAsset           4,952  GameResAlternative1689
+   TextAsset           4,928  GameResAlternative1537
+   TextAsset           4,924  GameResAlternative61022131
+   TextAsset           4,884  GameResAlternative61103111
+   TextAsset           4,880  GameResAlternative2283
+   TextAsset           4,876  GameResAlternative105311
+   TextAsset           4,876  GameResAlternative61053131
+   TextAsset           4,860  GameResAlternative1678
+   TextAsset           4,816  GameResAlternative103910
+   TextAsset           4,800  GameResAlternative622652
+   TextAsset           4,796  GameResAlternative110311
+   TextAsset           4,792  GameResAlternative2153
+   TextAsset           4,784  GameResAlternative103111
+   TextAsset           4,776  GameResAlternative622651
+   TextAsset           4,756  GameResAlternative2065
+   TextAsset           4,724  GameResAlternative2304
+   TextAsset           4,716  GameResAlternative2264
+   TextAsset           4,716  GameResAlternative2265
+-- TextAssets: 1269 (names, first 150):
+       2,924  GameResAlternative104713
+       1,932  GameResAlternative1058
+         848  GameResAlternative1175
+       3,908  GameResAlternative2097
+       1,384  GameResAlternative1794
+       1,448  GameResAlternative61032102
+       2,084  GameResAlternative1833
+       1,764  GameResAlternative619261
+       3,608  GameResAlternative1319
+       2,600  GameResAlternative1767
+       2,156  GameResAlternative61031101
+       3,188  GameResAlternative1455
+       2,840  GameResAlternative1647
+         824  GameResAlternative1063
+       2,136  GameResAlternative100610
+       2,908  GameResAlternative1908
+       4,672  GameResAlternative1377
+       1,952  GameResAlternative100511
+         748  GameResAlternative1055
+       1,712  GameResAlternative101511
+       1,572  GameResAlternative1804
+       3,768  GameResAlternative102111
+          88  GameResAlternative1271
+       2,216  GameResAlternative1584
+       2,544  GameResAlternative2023
+       3,524  GameResAlternative1539
+       2,280  GameResAlternative1457
+       2,772  GameResAlternative1949
+       3,516  GameResAlternative619961
+       1,448  GameResAlternative611172
+       2,004  GameResAlternative2125
+       2,032  GameResAlternative1303
+       2,228  GameResAlternative61010122
+       1,384  GameResAlternative61073111
+       2,732  GameResAlternative2024
+       1,460  GameResAlternative1574
+          88  GameResAlternative1072
+       2,120  GameResAlternative103110
+       3,044  GameResAlternative1609
+         128  GameResAlternative2192
+         240  GameResAlternative2142
+       1,460  GameResAlternative1275
+       1,196  GameResAlternative100911
+       2,076  GameResAlternative106410
+       1,848  GameResAlternative620141
+       4,236  GameResAlternative103114
+         108  GameResAlternative2162
+       2,008  GameResAlternative1487
+       1,356  GameResAlternative1525
+       1,952  GameResAlternative1995
+       2,476  GameResAlternative102912
+         936  GameResAlternative1656
+       1,448  GameResAlternative61032101
+       1,732  GameResAlternative1555
+       3,492  GameResAlternative2115
+       3,648  GameResAlternative2196
+       2,980  GameResAlternative1325
+       1,956  GameResAlternative2009
+       3,016  GameResAlternative1159
+       2,544  GameResAlternative1587
+         732  GameResAlternative102910
+       3,584  GameResAlternative1316
+       2,116  GameResAlternative1516
+       2,868  GameResAlternative2064
+       1,012  GameResAlternative1068
+       5,116  GameResAlternative2169
+       1,968  GameResAlternative1478
+          88  GameResAlternative1032
+       3,948  GameResAlternative2145
+       1,684  GameResAlternative619091
+         924  GameResAlternative1598
+       1,440  GameResAlternative1209
+       2,352  GameResAlternative101312
+       2,488  GameResAlternative2185
+       1,324  GameResAlternative1738
+       1,900  GameResAlternative1394
+         100  GameResAlternative1322
+         732  GameResAlternative1296
+       1,516  GameResAlternative622332
+       7,144  GameResAlternative622742
+       1,464  GameResAlternative612091
+       1,732  GameResAlternative1553
+       2,620  GameResAlternative102610
+       2,152  GameResAlternative1298
+       3,856  GameResAlternative1395
+       2,968  GameResAlternative1566
+       2,352  GameResAlternative101310
+       2,092  GameResAlternative1826
+       4,104  GameResAlternative105310
+       1,360  GameResAlternative1428
+       1,616  GameResAlternative1065
+       4,516  GameResAlternative2095
+       3,908  GameResAlternative1515
+       1,416  GameResAlternative61089111
+       2,944  GameResAlternative1414
+       1,180  GameResAlternative100711
+       1,124  GameResAlternative106112
+       1,752  GameResAlternative1863
+       2,808  GameResAlternative1645
+       4,884  GameResAlternative61103111
+       2,328  GameResAlternative1667
+       3,884  GameResAlternative1578
+       1,384  GameResAlternative1793
+       1,808  GameResAlternative105512
+       1,424  GameResAlternative61042101
+       2,872  GameResAlternative1743
+       1,488  GameResAlternative1196
+       1,624  GameResAlternative1715
+       2,792  GameResAlternative1197
+       1,516  GameResAlternative1819
+       1,260  GameResAlternative613331
+       2,532  GameResAlternative102211
+         140  GameResAlternative1862
+       1,300  GameResAlternative1523
+         960  GameResAlternative616571
+         144  GameResAlternative1015
+       2,452  GameResAlternative622532
+       4,384  GameResAlternative108012
+       3,704  GameResAlternative1888
+       1,952  GameResAlternative1993
+         352  GameResAlternative2051
+       1,348  GameResAlternative1115
+       3,440  GameResAlternative1016
+       2,116  GameResAlternative1514
+       1,072  GameResAlternative1135
+         784  GameResAlternative1026
+          84  GameResAlternative14060
+       4,000  GameResAlternative2146
+       2,076  GameResAlternative2173
+       2,244  GameResAlternative1464
+         204  GameResAlternative2072
+       3,600  GameResAlternative2037
+       1,612  GameResAlternative613571
+       4,624  GameResAlternative104712
+       3,608  GameResAlternative1693
+       1,520  GameResAlternative615451
+       4,784  GameResAlternative103111
+       3,764  GameResAlternative100113
+         876  GameResAlternative614831
+       4,244  GameResAlternative1979
+         124  GameResAlternative2322
+       2,216  GameResAlternative2154
+       2,844  GameResAlternative2117
+       1,416  GameResAlternative1419
+         132  GameResAlternative14005
+       2,804  GameResAlternative104410
+       1,660  GameResAlternative1909
+       1,988  GameResAlternative622941
+       1,224  GameResAlternative614051
+       2,856  GameResAlternative1529
+-- samples of the 25 biggest TextAssets:
+   [GameResAlternative0] binary (87%), first strings: ['GameResAlternative0', '$mulonggame_table_1', 'sfx_14068', 'sfx_1681', 'vo_14068', 'vo_1681', 'show_14068', 'show_1681', 'sfx_14063', 'sfx_1631', 'vo_14063', 'vo_1631', 'show_14063', 'show_1631', 'ui_shengli_01', 'ui_shengli_01_add', 'ui_shibai_01', 'ui_shibai_01_add', 'guangquan_sanxing_02+', 'guangquan_sanxing_03_add']
+   [GameResAlternative2273] text-like (93%):
+         GameResAlternative2273  �$  $mulonggame_table_1 0�      hero_Lukas_special�  hero_Lukas_special_skin02_addhero_Lukas_shou_skin�  hero_Lukas_shou_skin02_addLukas_beidong_Ul�  Lukas_beidong_Ul_skin02_addLukas_bullet_Aoe�  Lukas_bullet_Aoe_skin02_addLukas_ren_quan�  Lukas_ren_quan_s
+   [GameResAlternative1955] text-like (90%):
+         GameResAlternative1955  '  $mulonggame_table_1 0�      hero_SuperDragon_skin�  hero_superDragon_skin04_addhero_Dragon_skin�  hero_Dragon_skin04_addBlackDragon_Attack_Hit�  !BlackDragon_Attack_Hit_skin04_addBlackDragon_Attack1_Fire�  #BlackDragon_Attack1_Fire_skin04_addBlackDragon_At
+   [GameResAlternative622742] text-like (95%):
+         GameResAlternative622742�  $mulonggame_table_1 0g      hero_Lukas_shou_skin��	 #hero_Lukas_shou_skin03_Colour02_addLukas_bullet_Aoe��	 Lukas_bullet_Aoe_skin03_addLukas_ren_quan��	 Lukas_ren_quan_skin03_addLukas_renxingtai_attack01��	 $Lukas_renxingtai_attack01_skin03_addLukas_renxingtai
+   [GameResAlternative622741] text-like (95%):
+         GameResAlternative622741�  $mulonggame_table_1 0g      hero_Lukas_shou_skin��	 #hero_Lukas_shou_skin03_Colour01_addLukas_bullet_Aoe��	 Lukas_bullet_Aoe_skin03_addLukas_ren_quan��	 Lukas_ren_quan_skin03_addLukas_renxingtai_attack01��	 $Lukas_renxingtai_attack01_skin03_addLukas_renxingtai
+   [GameResAlternative2274] text-like (94%):
+         GameResAlternative2274  �  $mulonggame_table_1 0e      hero_Lukas_shou_skin�  hero_Lukas_shou_skin03_addLukas_bullet_Aoe�  Lukas_bullet_Aoe_skin03_addLukas_ren_quan�  Lukas_ren_quan_skin03_addLukas_renxingtai_attack01�  $Lukas_renxingtai_attack01_skin03_addLukas_renxingtai_attack02
+   [GameResAlternative620551] text-like (95%):
+         GameResAlternative620551c  $mulonggame_table_1 0v      budika_attack_01_bulletx	 ,ColorSkin_budika_attack_01_bullet_skin04_addbudika_attack_01_hitx	 )ColorSkin_budika_attack_01_hit_skin04_addbudika_attack_01x	 %ColorSkin_budika_attack_01_skin04_addbudika_attack_02_bulletx	 ,ColorSkin_b
+   [GameResAlternative2056] binary (89%), first strings: ['GameResAlternative2056', '$mulonggame_table_1', 'budika_attack_01_bullet', '"budika_attack_01_bullet_skin05_add', 'budika_attack_01_hit', 'budika_attack_01_hit_skin05_add', 'budika_attack_01', 'budika_attack_01_skin05_add', 'budika_attack_02_bullet', '"budika_attack_02_bullet_skin05_add', 'budika_attack_02_hit', 'budika_attack_02_hit_skin05_add', 'budika_attack_02', 'budika_attack_02_skin05_add', 'budika_attack_03_bullet', '"budika_attack_03_bullet_skin05_add', 'budika_attack_03_hit', 'budika_attack_03_hit_skin05_add', 'budika_attack_03', 'budika_attack_03_skin05_add']
+   [GameResAlternative110510] binary (89%), first strings: ['GameResAlternative110510', '$mulonggame_table_1', 'budika_attack_01_bullet', '"budika_attack_01_bullet_skin09_add', 'budika_attack_01_hit', 'budika_attack_01_hit_skin09_add', 'budika_attack_01', 'budika_attack_01_skin09_add', 'budika_attack_02_bullet', '"budika_attack_02_bullet_skin09_add', 'budika_attack_02_hit', 'budika_attack_02_hit_skin09_add', 'budika_attack_02', 'budika_attack_02_skin09_add', 'budika_attack_03_bullet', '"budika_attack_03_bullet_skin09_add', 'budika_attack_03_hit', 'budika_attack_03_hit_skin09_add', 'budika_attack_03', 'budika_attack_03_skin09_add']
+   [GameResAlternative2263] text-like (92%):
+         GameResAlternative2263  �  $mulonggame_table_1 0d      hero_kaijiashoubi_skin�  hero_kaijiashoubi_skin02_addKaijiacike_atk_hit�  Kaijiacike_atk_hit_skin02_addKaijiacike_attack01�  Kaijiacike_attack01_skin02_addKaijiacike_attack02�  Kaijiacike_attack02_skin02_addKaijiacike_attack03
+   [GameResAlternative2059] binary (89%), first strings: ['GameResAlternative2059', '$mulonggame_table_1', 'budika_attack_01_bullet', '"budika_attack_01_bullet_skin08_add', 'budika_attack_01_hit', 'budika_attack_01_hit_skin08_add', 'budika_attack_01', 'budika_attack_01_skin08_add', 'budika_attack_02_bullet', '"budika_attack_02_bullet_skin08_add', 'budika_attack_02_hit', 'budika_attack_02_hit_skin08_add', 'budika_attack_02', 'budika_attack_02_skin08_add', 'budika_attack_03_bullet', '"budika_attack_03_bullet_skin08_add', 'budika_attack_03_hit', 'budika_attack_03_hit_skin08_add', 'budika_attack_03', 'budika_attack_03_skin08_add']
+   [GameResAlternative2058] text-like (91%):
+         GameResAlternative2058    $mulonggame_table_1 0t      budika_attack_01_bullet
+        "budika_attack_01_bullet_skin07_addbudika_attack_01_hit
+        budika_attack_01_hit_skin07_addbudika_attack_01
+        budika_attack_01_skin07_addbudika_attack_02_bullet
+        "budika_attack_02_bullet_skin07_addbudika
+   [GameResAlternative1968] text-like (95%):
+         GameResAlternative1968  �  $mulonggame_table_1 0V      next_magneticmage_attack_bullet�  *next_magneticmage_attack_bullet_skin07_addnext_magneticmage_attack_hit�  'next_magneticmage_attack_hit_skin07_addnext_magneticmage_attack_qishou�  *next_magneticmage_attack_qishou_skin07_addnext_ma
+   [GameResAlternative1966] text-like (95%):
+         GameResAlternative1966  �  $mulonggame_table_1 0U      next_magneticmage_attack_bullet�  *next_magneticmage_attack_bullet_skin05_addnext_magneticmage_attack_hit�  'next_magneticmage_attack_hit_skin05_addnext_magneticmage_attack_qishou�  *next_magneticmage_attack_qishou_skin05_addnext_ma
+   [GameResAlternative1967] text-like (95%):
+         GameResAlternative1967  �  $mulonggame_table_1 0U      next_magneticmage_attack_bullet�  *next_magneticmage_attack_bullet_skin06_addnext_magneticmage_attack_hit�  'next_magneticmage_attack_hit_skin06_addnext_magneticmage_attack_qishou�  *next_magneticmage_attack_qishou_skin06_addnext_ma
+   [GameResAlternative2055] binary (89%), first strings: ['GameResAlternative2055', '$mulonggame_table_1', 'budika_attack_01_bullet', '"budika_attack_01_bullet_skin04_add', 'budika_attack_01_hit', 'budika_attack_01_hit_skin04_add', 'budika_attack_01', 'budika_attack_01_skin04_add', 'budika_attack_02_bullet', '"budika_attack_02_bullet_skin04_add', 'budika_attack_02_hit', 'budika_attack_02_hit_skin04_add', 'budika_attack_02', 'budika_attack_02_skin04_add', 'budika_attack_03_bullet', '"budika_attack_03_bullet_skin04_add', 'budika_attack_03_hit', 'budika_attack_03_hit_skin04_add', 'budika_attack_03', 'budika_attack_03_skin04_add']
+   [GameResAlternative1695] text-like (94%):
+         GameResAlternative1695  -  $mulonggame_table_1 0U      hero_nextbadninja_kuijia_next�  (hero_nextbadninja_kuijia_next_skin04_addhero_nextsuperninja_next�  #hero_nextsuperninja_next_skin04_add nextbadninja_beidong_biaoji_next�  +nextbadninja_beidong_biaoji_next_skin04_add$nextbadninja_beid
+   [GameResAlternative619571] text-like (96%):
+         GameResAlternative619571   $mulonggame_table_1 0_      hero_SuperDragon_skin3t	 #hero_superDragon_skin06_Color01_addhero_Dragon_skin3t	 hero_Dragon_skin06_Color01_addBlackDragon_Attack_Hit3t	 +ColorSkin_BlackDragon_Attack_Hit_skin06_addBlackDragon_Attack1_Fire3t	 -ColorSkin_BlackDragon_At
+   [GameResAlternative106312] text-like (93%):
+         GameResAlternative106312�  $mulonggame_table_1 0_      hero_evilgirl_skinH� hero_evilgirl_skin11_addhero_evilgirl_skin_extlowH� hero_evilgirl_skin11_extlow_addselena_sign_2H� selena_sign_2_skin11_addselena_sign_1H� selena_sign_1_skin11_addselena_mag_skill03H� selena_mag_skill03_
+   [GameResAlternative1958] text-like (91%):
+         GameResAlternative1958  �  $mulonggame_table_1 0_      hero_SuperDragon_skin�  hero_superDragon_skin07_addhero_Dragon_skin�  hero_Dragon_skin07_addBlackDragon_Attack_Hit�  !BlackDragon_Attack_Hit_skin07_addBlackDragon_Attack1_Fire�  #BlackDragon_Attack1_Fire_skin07_addBlackDragon_At
+   [GameResAlternative1969] text-like (95%):
+         GameResAlternative1969  q  $mulonggame_table_1 0I      next_magneticmage_attack_bullet�  *next_magneticmage_attack_bullet_skin08_addnext_magneticmage_attack_hit�  'next_magneticmage_attack_hit_skin08_addnext_magneticmage_attack_qishou�  *next_magneticmage_attack_qishou_skin08_addnext_ma
+   [GameResAlternative2136] text-like (91%):
+         GameResAlternative2136  8  $mulonggame_table_1 0e      hero_lie_skinX  hero_lie_skin05_addYin_attack_01X  Yin_attack_01_skin05_addYin_attack_02X  Yin_attack_02_skin05_addYin_attack_03X  Yin_attack_03_skin05_addYin_attack_hitX  Yin_attack_hit_skin05_addYin_lie_attack_hitX  Yin
+   [GameResAlternative1957] text-like (91%):
+         GameResAlternative1957  .  $mulonggame_table_1 0\      hero_SuperDragon_skin�  hero_superDragon_skin06_addhero_Dragon_skin�  hero_Dragon_skin06_addBlackDragon_Attack_Hit�  !BlackDragon_Attack_Hit_skin06_addBlackDragon_Attack1_Fire�  #BlackDragon_Attack1_Fire_skin06_addBlackDragon_At
+   [GameResAlternative1956] text-like (91%):
+         GameResAlternative1956  .  $mulonggame_table_1 0\      hero_SuperDragon_skin�  hero_superDragon_skin05_addhero_Dragon_skin�  hero_Dragon_skin05_addBlackDragon_Attack_Hit�  !BlackDragon_Attack_Hit_skin05_addBlackDragon_Attack1_Fire�  #BlackDragon_Attack1_Fire_skin05_addBlackDragon_At
+   [GameResAlternative2134] text-like (91%):
+         GameResAlternative2134    $mulonggame_table_1 0c      Atlas_SkillIconAdd32_add/S11310V  &Atlas_SkillIconAdd34_add/S11310_Skin01Atlas_SkillIconAdd32_add/S11315V  &Atlas_SkillIconAdd34_add/S11315_Skin01Atlas_SkillIconAdd32_add/S11320V  &Atlas_SkillIconAdd34_add/S11320_Skin01Atlas_SkillIc
+-- hero-name search (well-known names as search words):
+   none of the search words occur in this bundle
+
+##### LoadResModule.unity3d   file 7,603,683 bytes   0 objects
+types: 
+container paths: 0; first 40:
+-- largest 60 objects (type, name, bytes):
+-- TextAssets: 0 (names, first 150):
+-- samples of the 25 biggest TextAssets:
+-- hero-name search (well-known names as search words):
+   none of the search words occur in this bundle
+
+##### Document.unity3d   file 38,513,019 bytes   0 objects
+types: 
+container paths: 0; first 40:
+-- largest 60 objects (type, name, bytes):
+-- TextAssets: 0 (names, first 150):
+-- samples of the 25 biggest TextAssets:
+-- hero-name search (well-known names as search words):
+   none of the search words occur in this bundle
+
+##### HeroCostume_native.unity3d: NOT DOWNLOADED
