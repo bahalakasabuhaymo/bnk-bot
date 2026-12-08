@@ -1,0 +1,41 @@
+name: bnk-heroes
+run-name: refresh hero list (${{ inputs.version }})
+
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "Game version", required: true }
+      chat:    { description: "Telegram chat id", required: false, default: "" }
+      message: { description: "Message id",       required: false, default: "" }
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bnk-heroes
+  cancel-in-progress: false
+
+jobs:
+  heroes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python heroes.py "$VERSION"
+        env:
+          VERSION: ${{ inputs.version }}
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          JOB_CHAT: ${{ inputs.chat }}
+          JOB_MSG: ${{ inputs.message }}
+      - name: Save results to the repo
+        run: |
+          git config user.name "bnk-bot"
+          git config user.email "bnk-bot@users.noreply.github.com"
+          git add data
+          git commit -m "hero list for ${{ inputs.version }}" || echo "nothing changed"
+          git push
