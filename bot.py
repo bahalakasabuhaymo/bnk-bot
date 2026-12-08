@@ -181,12 +181,13 @@ def _run_job(chat, cfg, hero, src_skin, tgt_skins, mid=None):
     tee = Tee()
     stop = threading.Event()
 
+    t0 = time.time()
+
     def ticker():
-        shown = ""
-        while not stop.wait(6):
-            if tee.last and tee.last != shown:
-                shown = tee.last
-                edit(chat, mid, f"⏳ Working…\n{shown[:200]}")
+        while not stop.wait(5):
+            clock = bnk.fmt_time(time.time() - t0)
+            note = f"\n{tee.last[:160]}" if tee.last else ""
+            edit(chat, mid, f"⏳ Working…  ⏱ {clock}{note}")
 
     threading.Thread(target=ticker, daemon=True).start()
 
@@ -242,10 +243,11 @@ def _run_job(chat, cfg, hero, src_skin, tgt_skins, mid=None):
     edit(chat, mid, f"🎉 Done in {bnk.fmt_time(time.time() - started)}\n" + "\n".join(lines),
          [[{"text": "🏠 Menu", "callback_data": "menu"}]])
 
+    took = bnk.fmt_time(time.time() - started)
     for r in summary:
         if r["files"]:
             for path in zip_parts(r["target"]):
-                send_file(chat, path, f"skin {r['target']}")
+                send_file(chat, path, f"✅ Successful! {took}")
     shutil.rmtree(bnk.OUTPUT_DIR, ignore_errors=True)
 
 
