@@ -1,273 +1,267 @@
-version 1258.1
-135 heroes, 1171 skins
+version 1146.1
+131 heroes, 1048 skins
 
-##### GameResAlternative.unity3d   file 780,252 bytes   1270 objects
-types: TextAsset=1269, AssetBundle=1
-container paths: 1269; first 40:
-   assets/ab/gameresalternative108911.bytes
-   assets/ab/gameresalternative100113.bytes
-   assets/ab/gameresalternative1019.bytes
-   assets/ab/gameresalternative1478.bytes
-   assets/ab/gameresalternative1945.bytes
-   assets/ab/gameresalternative1065.bytes
-   assets/ab/gameresalternative621762.bytes
-   assets/ab/gameresalternative2156.bytes
+##### GameResAlternative.unity3d   file 632,286 bytes   1111 objects
+types: TextAsset=1110, AssetBundle=1
+container paths: 1110; first 40:
+   assets/ab/gameresalternative101510.bytes
+   assets/ab/gameresalternative1609.bytes
+   assets/ab/gameresalternative1738.bytes
+   assets/ab/gameresalternative14060.bytes
+   assets/ab/gameresalternative1189.bytes
+   assets/ab/gameresalternative2042.bytes
+   assets/ab/gameresalternative105210.bytes
+   assets/ab/gameresalternative1947.bytes
+   assets/ab/gameresalternative1157.bytes
+   assets/ab/gameresalternative1616.bytes
+   assets/ab/gameresalternative1323.bytes
+   assets/ab/gameresalternative1524.bytes
+   assets/ab/gameresalternative1588.bytes
+   assets/ab/gameresalternative1834.bytes
+   assets/ab/gameresalternative615161.bytes
+   assets/ab/gameresalternative612531.bytes
+   assets/ab/gameresalternative1197.bytes
+   assets/ab/gameresalternative1639.bytes
    assets/ab/gameresalternative1632.bytes
-   assets/ab/gameresalternative1502.bytes
-   assets/ab/gameresalternative1802.bytes
-   assets/ab/gameresalternative1435.bytes
-   assets/ab/gameresalternative2074.bytes
-   assets/ab/gameresalternative1063.bytes
-   assets/ab/gameresalternative2167.bytes
-   assets/ab/gameresalternative621441.bytes
-   assets/ab/gameresalternative1756.bytes
-   assets/ab/gameresalternative61053131.bytes
-   assets/ab/gameresalternative615951.bytes
-   assets/ab/gameresalternative1352.bytes
-   assets/ab/gameresalternative1858.bytes
-   assets/ab/gameresalternative106013.bytes
-   assets/ab/gameresalternative1239.bytes
-   assets/ab/gameresalternative1363.bytes
-   assets/ab/gameresalternative101811.bytes
-   assets/ab/gameresalternative102112.bytes
-   assets/ab/gameresalternative1017.bytes
-   assets/ab/gameresalternative107913.bytes
-   assets/ab/gameresalternative1679.bytes
-   assets/ab/gameresalternative1042.bytes
-   assets/ab/gameresalternative622131.bytes
-   assets/ab/gameresalternative1905.bytes
-   assets/ab/gameresalternative1025.bytes
-   assets/ab/gameresalternative2013.bytes
-   assets/ab/gameresalternative1862.bytes
-   assets/ab/gameresalternative2226.bytes
-   assets/ab/gameresalternative1717.bytes
-   assets/ab/gameresalternative1388.bytes
-   assets/ab/gameresalternative1204.bytes
-   assets/ab/gameresalternative1264.bytes
+   assets/ab/gameresalternative1773.bytes
+   assets/ab/gameresalternative622531.bytes
+   assets/ab/gameresalternative1425.bytes
+   assets/ab/gameresalternative1367.bytes
+   assets/ab/gameresalternative1177.bytes
+   assets/ab/gameresalternative1817.bytes
+   assets/ab/gameresalternative1176.bytes
+   assets/ab/gameresalternative108011.bytes
+   assets/ab/gameresalternative1304.bytes
+   assets/ab/gameresalternative1455.bytes
+   assets/ab/gameresalternative2265.bytes
+   assets/ab/gameresalternative2162.bytes
+   assets/ab/gameresalternative1557.bytes
+   assets/ab/gameresalternative1385.bytes
+   assets/ab/gameresalternative106512.bytes
+   assets/ab/gameresalternative2094.bytes
+   assets/ab/gameresalternative1227.bytes
+   assets/ab/gameresalternative1214.bytes
+   assets/ab/gameresalternative1644.bytes
+   assets/ab/gameresalternative613261.bytes
+   assets/ab/gameresalternative619091.bytes
 -- largest 60 objects (type, name, bytes):
-   TextAsset         213,240  GameResAlternative0
-   AssetBundle        96,792  assets/streamingassets/document/android/gameresalternative.unity3d
+   TextAsset         150,492  GameResAlternative0
+   AssetBundle        84,628  assets/streamingassets/document/android/gameresalternative.unity3d
    TextAsset           9,476  GameResAlternative2273
    TextAsset           7,752  GameResAlternative1955
-   TextAsset           7,144  GameResAlternative622742
-   TextAsset           7,144  GameResAlternative622741
-   TextAsset           7,088  GameResAlternative2274
    TextAsset           6,788  GameResAlternative620551
    TextAsset           6,456  GameResAlternative2056
    TextAsset           6,412  GameResAlternative110510
    TextAsset           6,312  GameResAlternative2263
    TextAsset           6,180  GameResAlternative2059
-   TextAsset           6,180  GameResAlternative2058
-   TextAsset           6,124  GameResAlternative1968
-   TextAsset           6,064  GameResAlternative1966
-   TextAsset           6,056  GameResAlternative1967
    TextAsset           6,040  GameResAlternative2055
    TextAsset           5,968  GameResAlternative1695
-   TextAsset           5,952  GameResAlternative619571
-   TextAsset           5,884  GameResAlternative106312
+   TextAsset           5,884  GameResAlternative619571
    TextAsset           5,624  GameResAlternative1958
-   TextAsset           5,524  GameResAlternative1969
    TextAsset           5,464  GameResAlternative2136
    TextAsset           5,456  GameResAlternative1957
-   TextAsset           5,456  GameResAlternative1956
-   TextAsset           5,424  GameResAlternative2134
    TextAsset           5,352  GameResAlternative2137
+   TextAsset           5,340  GameResAlternative106311
    TextAsset           5,332  GameResAlternative102210
-   TextAsset           5,300  GameResAlternative100311
-   TextAsset           5,292  GameResAlternative106311
-   TextAsset           5,272  GameResAlternative102214
    TextAsset           5,212  GameResAlternative2167
-   TextAsset           5,188  GameResAlternative1954
-   TextAsset           5,188  GameResAlternative1945
+   TextAsset           5,184  GameResAlternative2058
    TextAsset           5,184  GameResAlternative1503
-   TextAsset           5,116  GameResAlternative2169
    TextAsset           5,088  GameResAlternative1504
-   TextAsset           5,064  GameResAlternative2163
+   TextAsset           5,080  GameResAlternative1966
    TextAsset           5,056  GameResAlternative2174
    TextAsset           5,056  GameResAlternative2214
+   TextAsset           5,032  GameResAlternative2134
    TextAsset           5,000  GameResAlternative101812
-   TextAsset           4,972  GameResAlternative1258
    TextAsset           4,952  GameResAlternative1689
-   TextAsset           4,928  GameResAlternative1537
-   TextAsset           4,924  GameResAlternative61022131
-   TextAsset           4,884  GameResAlternative61103111
+   TextAsset           4,912  GameResAlternative2163
    TextAsset           4,880  GameResAlternative2283
    TextAsset           4,876  GameResAlternative105311
    TextAsset           4,876  GameResAlternative61053131
+   TextAsset           4,872  GameResAlternative1954
    TextAsset           4,860  GameResAlternative1678
+   TextAsset           4,832  GameResAlternative1945
    TextAsset           4,816  GameResAlternative103910
-   TextAsset           4,800  GameResAlternative622652
-   TextAsset           4,796  GameResAlternative110311
-   TextAsset           4,792  GameResAlternative2153
+   TextAsset           4,784  GameResAlternative1258
    TextAsset           4,784  GameResAlternative103111
-   TextAsset           4,776  GameResAlternative622651
-   TextAsset           4,756  GameResAlternative2065
-   TextAsset           4,724  GameResAlternative2304
    TextAsset           4,716  GameResAlternative2264
-   TextAsset           4,716  GameResAlternative2265
--- TextAssets: 1269 (names, first 150):
-       2,924  GameResAlternative104713
-       1,932  GameResAlternative1058
-         848  GameResAlternative1175
-       3,908  GameResAlternative2097
-       1,384  GameResAlternative1794
-       1,448  GameResAlternative61032102
-       2,084  GameResAlternative1833
-       1,764  GameResAlternative619261
-       3,608  GameResAlternative1319
-       2,600  GameResAlternative1767
-       2,156  GameResAlternative61031101
-       3,188  GameResAlternative1455
-       2,840  GameResAlternative1647
-         824  GameResAlternative1063
-       2,136  GameResAlternative100610
-       2,908  GameResAlternative1908
-       4,672  GameResAlternative1377
-       1,952  GameResAlternative100511
+   TextAsset           4,672  GameResAlternative1378
+   TextAsset           4,672  GameResAlternative1377
+   TextAsset           4,644  GameResAlternative1838
+   TextAsset           4,624  GameResAlternative104712
+   TextAsset           4,584  GameResAlternative2153
+   TextAsset           4,568  GameResAlternative1634
+   TextAsset           4,552  GameResAlternative1289
+   TextAsset           4,516  GameResAlternative2095
+   TextAsset           4,480  GameResAlternative1956
+   TextAsset           4,472  GameResAlternative1746
+   TextAsset           4,468  GameResAlternative107913
+   TextAsset           4,456  GameResAlternative1946
+   TextAsset           4,456  GameResAlternative619471
+   TextAsset           4,456  GameResAlternative1976
+   TextAsset           4,448  GameResAlternative105711
+   TextAsset           4,420  GameResAlternative621451
+   TextAsset           4,384  GameResAlternative108012
+   TextAsset           4,376  GameResAlternative2169
+   TextAsset           4,376  GameResAlternative1969
+   TextAsset           4,348  GameResAlternative1947
+   TextAsset           4,332  GameResAlternative105313
+-- TextAssets: 1110 (names, first 150):
+         284  GameResAlternative1312
+         108  GameResAlternative14089
+       3,360  GameResAlternative2126
+       1,976  GameResAlternative2042
+       2,260  GameResAlternative1683
+       2,032  GameResAlternative1468
+       2,612  GameResAlternative621351
+       1,304  GameResAlternative100511
+       2,512  GameResAlternative621851
+       4,160  GameResAlternative1225
+         840  GameResAlternative615881
+         132  GameResAlternative14063
+         720  GameResAlternative1164
+       1,088  GameResAlternative1127
+       1,944  GameResAlternative1237
+       1,960  GameResAlternative618672
+       2,256  GameResAlternative1045
+       4,784  GameResAlternative1258
+         720  GameResAlternative1167
+       2,068  GameResAlternative613731
+       4,952  GameResAlternative1689
+         836  GameResAlternative1299
+         868  GameResAlternative1344
+       1,900  GameResAlternative621931
          748  GameResAlternative1055
-       1,712  GameResAlternative101511
-       1,572  GameResAlternative1804
-       3,768  GameResAlternative102111
-          88  GameResAlternative1271
-       2,216  GameResAlternative1584
-       2,544  GameResAlternative2023
-       3,524  GameResAlternative1539
-       2,280  GameResAlternative1457
-       2,772  GameResAlternative1949
-       3,516  GameResAlternative619961
-       1,448  GameResAlternative611172
-       2,004  GameResAlternative2125
-       2,032  GameResAlternative1303
-       2,228  GameResAlternative61010122
-       1,384  GameResAlternative61073111
-       2,732  GameResAlternative2024
-       1,460  GameResAlternative1574
-          88  GameResAlternative1072
-       2,120  GameResAlternative103110
-       3,044  GameResAlternative1609
-         128  GameResAlternative2192
-         240  GameResAlternative2142
-       1,460  GameResAlternative1275
-       1,196  GameResAlternative100911
-       2,076  GameResAlternative106410
-       1,848  GameResAlternative620141
-       4,236  GameResAlternative103114
-         108  GameResAlternative2162
-       2,008  GameResAlternative1487
-       1,356  GameResAlternative1525
-       1,952  GameResAlternative1995
-       2,476  GameResAlternative102912
-         936  GameResAlternative1656
-       1,448  GameResAlternative61032101
-       1,732  GameResAlternative1555
-       3,492  GameResAlternative2115
-       3,648  GameResAlternative2196
-       2,980  GameResAlternative1325
-       1,956  GameResAlternative2009
-       3,016  GameResAlternative1159
-       2,544  GameResAlternative1587
-         732  GameResAlternative102910
-       3,584  GameResAlternative1316
+       9,476  GameResAlternative2273
+       2,048  GameResAlternative100114
+       2,212  GameResAlternative1309
+       1,276  GameResAlternative1447
+       2,120  GameResAlternative1318
+       1,868  GameResAlternative1706
+       3,984  GameResAlternative61079121
+       3,692  GameResAlternative2038
+         692  GameResAlternative610261
+       2,420  GameResAlternative1393
+       1,624  GameResAlternative1718
+       1,332  GameResAlternative612031
+       1,016  GameResAlternative617572
+       1,440  GameResAlternative614182
+       3,244  GameResAlternative2007
+       1,236  GameResAlternative1783
+       2,068  GameResAlternative2004
+       1,488  GameResAlternative2233
+         104  GameResAlternative1053
+       1,624  GameResAlternative1714
+       1,636  GameResAlternative1904
+       3,856  GameResAlternative1399
+       3,504  GameResAlternative1809
+       1,752  GameResAlternative1864
        2,116  GameResAlternative1516
-       2,868  GameResAlternative2064
-       1,012  GameResAlternative1068
-       5,116  GameResAlternative2169
-       1,968  GameResAlternative1478
-          88  GameResAlternative1032
-       3,948  GameResAlternative2145
-       1,684  GameResAlternative619091
-         924  GameResAlternative1598
+       3,768  GameResAlternative2008
+       2,164  GameResAlternative1673
+       1,024  GameResAlternative616241
+         640  GameResAlternative1892
+       1,480  GameResAlternative1334
+       1,024  GameResAlternative2223
+       3,184  GameResAlternative100310
+       1,064  GameResAlternative1056
+       1,968  GameResAlternative1308
+       1,636  GameResAlternative1217
+       1,492  GameResAlternative1548
+       1,392  GameResAlternative1573
+       2,552  GameResAlternative1557
+       2,324  GameResAlternative2127
+       1,196  GameResAlternative1097
+       1,348  GameResAlternative2063
+         100  GameResAlternative13032
+       1,492  GameResAlternative1545
+          88  GameResAlternative1072
+       1,324  GameResAlternative1475
+       2,728  GameResAlternative2254
+       1,300  GameResAlternative1825
        1,440  GameResAlternative1209
-       2,352  GameResAlternative101312
-       2,488  GameResAlternative2185
-       1,324  GameResAlternative1738
-       1,900  GameResAlternative1394
-         100  GameResAlternative1322
-         732  GameResAlternative1296
-       1,516  GameResAlternative622332
-       7,144  GameResAlternative622742
-       1,464  GameResAlternative612091
-       1,732  GameResAlternative1553
-       2,620  GameResAlternative102610
-       2,152  GameResAlternative1298
-       3,856  GameResAlternative1395
-       2,968  GameResAlternative1566
-       2,352  GameResAlternative101310
-       2,092  GameResAlternative1826
-       4,104  GameResAlternative105310
-       1,360  GameResAlternative1428
-       1,616  GameResAlternative1065
-       4,516  GameResAlternative2095
-       3,908  GameResAlternative1515
-       1,416  GameResAlternative61089111
-       2,944  GameResAlternative1414
-       1,180  GameResAlternative100711
-       1,124  GameResAlternative106112
-       1,752  GameResAlternative1863
-       2,808  GameResAlternative1645
-       4,884  GameResAlternative61103111
-       2,328  GameResAlternative1667
-       3,884  GameResAlternative1578
-       1,384  GameResAlternative1793
-       1,808  GameResAlternative105512
-       1,424  GameResAlternative61042101
-       2,872  GameResAlternative1743
-       1,488  GameResAlternative1196
-       1,624  GameResAlternative1715
-       2,792  GameResAlternative1197
-       1,516  GameResAlternative1819
-       1,260  GameResAlternative613331
-       2,532  GameResAlternative102211
-         140  GameResAlternative1862
-       1,300  GameResAlternative1523
-         960  GameResAlternative616571
-         144  GameResAlternative1015
-       2,452  GameResAlternative622532
-       4,384  GameResAlternative108012
-       3,704  GameResAlternative1888
+       4,200  GameResAlternative1577
+       2,828  GameResAlternative1778
+       1,640  GameResAlternative1554
+       4,044  GameResAlternative1229
+       2,040  GameResAlternative1374
+       3,640  GameResAlternative1282
+       1,556  GameResAlternative1667
+       4,044  GameResAlternative1518
+         108  GameResAlternative14083
+       4,240  GameResAlternative2155
+       3,524  GameResAlternative1866
+       2,312  GameResAlternative1776
+       3,316  GameResAlternative1935
+       2,144  GameResAlternative1385
+       2,184  GameResAlternative1343
+         924  GameResAlternative1595
+       2,116  GameResAlternative1513
+       2,964  GameResAlternative1974
+       1,260  GameResAlternative101410
+       1,980  GameResAlternative1854
+       2,864  GameResAlternative1383
+       1,332  GameResAlternative1527
+       2,184  GameResAlternative2094
+         832  GameResAlternative1495
+       2,976  GameResAlternative1646
+       1,684  GameResAlternative619091
+       2,752  GameResAlternative1259
+       1,196  GameResAlternative1099
+         104  GameResAlternative1942
+       1,760  GameResAlternative621131
+         900  GameResAlternative611051
+       2,148  GameResAlternative1036
+       3,348  GameResAlternative2057
+       2,972  GameResAlternative1984
+       2,616  GameResAlternative106511
+       2,884  GameResAlternative622651
+       2,760  GameResAlternative620251
+       1,864  GameResAlternative2193
+       2,084  GameResAlternative1837
+       1,460  GameResAlternative1275
+       2,280  GameResAlternative1457
+       1,124  GameResAlternative1614
+         992  GameResAlternative617531
+       3,244  GameResAlternative1869
+       1,300  GameResAlternative614431
+       3,772  GameResAlternative1917
+       1,556  GameResAlternative613561
+       3,120  GameResAlternative103310
+       3,272  GameResAlternative1803
+       2,088  GameResAlternative2033
+       2,848  GameResAlternative1395
+       2,100  GameResAlternative1687
+       2,596  GameResAlternative615061
+       1,256  GameResAlternative1874
+       2,392  GameResAlternative1287
        1,952  GameResAlternative1993
-         352  GameResAlternative2051
-       1,348  GameResAlternative1115
-       3,440  GameResAlternative1016
-       2,116  GameResAlternative1514
-       1,072  GameResAlternative1135
-         784  GameResAlternative1026
-          84  GameResAlternative14060
-       4,000  GameResAlternative2146
-       2,076  GameResAlternative2173
-       2,244  GameResAlternative1464
-         204  GameResAlternative2072
-       3,600  GameResAlternative2037
-       1,612  GameResAlternative613571
-       4,624  GameResAlternative104712
-       3,608  GameResAlternative1693
-       1,520  GameResAlternative615451
-       4,784  GameResAlternative103111
-       3,764  GameResAlternative100113
-         876  GameResAlternative614831
-       4,244  GameResAlternative1979
-         124  GameResAlternative2322
-       2,216  GameResAlternative2154
-       2,844  GameResAlternative2117
+       1,736  GameResAlternative1975
+       2,120  GameResAlternative1315
+       1,260  GameResAlternative1148
+         156  GameResAlternative1292
+       1,328  GameResAlternative618231
+       1,640  GameResAlternative1553
+         816  GameResAlternative1588
+         108  GameResAlternative2061
+       2,884  GameResAlternative2265
+       2,680  GameResAlternative1098
+       2,040  GameResAlternative1373
+       4,832  GameResAlternative1945
+         840  GameResAlternative1483
+       2,392  GameResAlternative2144
+       1,460  GameResAlternative1575
+       1,272  GameResAlternative612382
+       1,432  GameResAlternative1328
+       1,196  GameResAlternative104012
+       2,252  GameResAlternative101714
+       1,804  GameResAlternative1084
        1,416  GameResAlternative1419
-         132  GameResAlternative14005
-       2,804  GameResAlternative104410
-       1,660  GameResAlternative1909
-       1,988  GameResAlternative622941
-       1,224  GameResAlternative614051
-       2,856  GameResAlternative1529
 -- samples of the 25 biggest TextAssets:
-   [GameResAlternative0] binary (87%), first strings: ['GameResAlternative0', '$mulonggame_table_1', 'sfx_14068', 'sfx_1681', 'vo_14068', 'vo_1681', 'show_14068', 'show_1681', 'sfx_14063', 'sfx_1631', 'vo_14063', 'vo_1631', 'show_14063', 'show_1631', 'ui_shengli_01', 'ui_shengli_01_add', 'ui_shibai_01', 'ui_shibai_01_add', 'guangquan_sanxing_02+', 'guangquan_sanxing_03_add']
+   [GameResAlternative0] binary (87%), first strings: ['GameResAlternative0', '$mulonggame_table_1', 'sfx_14068', 'sfx_1681', 'vo_14068', 'vo_1681', 'show_14068', 'show_1681', 'ui_shengli_01', 'ui_shengli_01_add', 'ui_shibai_01', 'ui_shibai_01_add', 'guangquan_sanxing_02+', 'guangquan_sanxing_03_add', 'guangquan_sanxing_02Red+', 'guangquan_sanxing_03Red_add', 'mon_fallenrider', 'mon_fallenrider_skin_add', 'yingxiong_chushengy', 'chusheng_zuqiu_add']
    [GameResAlternative2273] text-like (93%):
          GameResAlternative2273  �$  $mulonggame_table_1 0�      hero_Lukas_special�  hero_Lukas_special_skin02_addhero_Lukas_shou_skin�  hero_Lukas_shou_skin02_addLukas_beidong_Ul�  Lukas_beidong_Ul_skin02_addLukas_bullet_Aoe�  Lukas_bullet_Aoe_skin02_addLukas_ren_quan�  Lukas_ren_quan_s
    [GameResAlternative1955] text-like (90%):
          GameResAlternative1955  '  $mulonggame_table_1 0�      hero_SuperDragon_skin�  hero_superDragon_skin04_addhero_Dragon_skin�  hero_Dragon_skin04_addBlackDragon_Attack_Hit�  !BlackDragon_Attack_Hit_skin04_addBlackDragon_Attack1_Fire�  #BlackDragon_Attack1_Fire_skin04_addBlackDragon_At
-   [GameResAlternative622742] text-like (95%):
-         GameResAlternative622742�  $mulonggame_table_1 0g      hero_Lukas_shou_skin��	 #hero_Lukas_shou_skin03_Colour02_addLukas_bullet_Aoe��	 Lukas_bullet_Aoe_skin03_addLukas_ren_quan��	 Lukas_ren_quan_skin03_addLukas_renxingtai_attack01��	 $Lukas_renxingtai_attack01_skin03_addLukas_renxingtai
-   [GameResAlternative622741] text-like (95%):
-         GameResAlternative622741�  $mulonggame_table_1 0g      hero_Lukas_shou_skin��	 #hero_Lukas_shou_skin03_Colour01_addLukas_bullet_Aoe��	 Lukas_bullet_Aoe_skin03_addLukas_ren_quan��	 Lukas_ren_quan_skin03_addLukas_renxingtai_attack01��	 $Lukas_renxingtai_attack01_skin03_addLukas_renxingtai
-   [GameResAlternative2274] text-like (94%):
-         GameResAlternative2274  �  $mulonggame_table_1 0e      hero_Lukas_shou_skin�  hero_Lukas_shou_skin03_addLukas_bullet_Aoe�  Lukas_bullet_Aoe_skin03_addLukas_ren_quan�  Lukas_ren_quan_skin03_addLukas_renxingtai_attack01�  $Lukas_renxingtai_attack01_skin03_addLukas_renxingtai_attack02
    [GameResAlternative620551] text-like (95%):
          GameResAlternative620551c  $mulonggame_table_1 0v      budika_attack_01_bulletx	 ,ColorSkin_budika_attack_01_bullet_skin04_addbudika_attack_01_hitx	 )ColorSkin_budika_attack_01_hit_skin04_addbudika_attack_01x	 %ColorSkin_budika_attack_01_skin04_addbudika_attack_02_bulletx	 ,ColorSkin_b
    [GameResAlternative2056] binary (89%), first strings: ['GameResAlternative2056', '$mulonggame_table_1', 'budika_attack_01_bullet', '"budika_attack_01_bullet_skin05_add', 'budika_attack_01_hit', 'budika_attack_01_hit_skin05_add', 'budika_attack_01', 'budika_attack_01_skin05_add', 'budika_attack_02_bullet', '"budika_attack_02_bullet_skin05_add', 'budika_attack_02_hit', 'budika_attack_02_hit_skin05_add', 'budika_attack_02', 'budika_attack_02_skin05_add', 'budika_attack_03_bullet', '"budika_attack_03_bullet_skin05_add', 'budika_attack_03_hit', 'budika_attack_03_hit_skin05_add', 'budika_attack_03', 'budika_attack_03_skin05_add']
@@ -275,41 +269,45 @@ container paths: 1269; first 40:
    [GameResAlternative2263] text-like (92%):
          GameResAlternative2263  �  $mulonggame_table_1 0d      hero_kaijiashoubi_skin�  hero_kaijiashoubi_skin02_addKaijiacike_atk_hit�  Kaijiacike_atk_hit_skin02_addKaijiacike_attack01�  Kaijiacike_attack01_skin02_addKaijiacike_attack02�  Kaijiacike_attack02_skin02_addKaijiacike_attack03
    [GameResAlternative2059] binary (89%), first strings: ['GameResAlternative2059', '$mulonggame_table_1', 'budika_attack_01_bullet', '"budika_attack_01_bullet_skin08_add', 'budika_attack_01_hit', 'budika_attack_01_hit_skin08_add', 'budika_attack_01', 'budika_attack_01_skin08_add', 'budika_attack_02_bullet', '"budika_attack_02_bullet_skin08_add', 'budika_attack_02_hit', 'budika_attack_02_hit_skin08_add', 'budika_attack_02', 'budika_attack_02_skin08_add', 'budika_attack_03_bullet', '"budika_attack_03_bullet_skin08_add', 'budika_attack_03_hit', 'budika_attack_03_hit_skin08_add', 'budika_attack_03', 'budika_attack_03_skin08_add']
-   [GameResAlternative2058] text-like (91%):
-         GameResAlternative2058    $mulonggame_table_1 0t      budika_attack_01_bullet
-        "budika_attack_01_bullet_skin07_addbudika_attack_01_hit
-        budika_attack_01_hit_skin07_addbudika_attack_01
-        budika_attack_01_skin07_addbudika_attack_02_bullet
-        "budika_attack_02_bullet_skin07_addbudika
-   [GameResAlternative1968] text-like (95%):
-         GameResAlternative1968  �  $mulonggame_table_1 0V      next_magneticmage_attack_bullet�  *next_magneticmage_attack_bullet_skin07_addnext_magneticmage_attack_hit�  'next_magneticmage_attack_hit_skin07_addnext_magneticmage_attack_qishou�  *next_magneticmage_attack_qishou_skin07_addnext_ma
-   [GameResAlternative1966] text-like (95%):
-         GameResAlternative1966  �  $mulonggame_table_1 0U      next_magneticmage_attack_bullet�  *next_magneticmage_attack_bullet_skin05_addnext_magneticmage_attack_hit�  'next_magneticmage_attack_hit_skin05_addnext_magneticmage_attack_qishou�  *next_magneticmage_attack_qishou_skin05_addnext_ma
-   [GameResAlternative1967] text-like (95%):
-         GameResAlternative1967  �  $mulonggame_table_1 0U      next_magneticmage_attack_bullet�  *next_magneticmage_attack_bullet_skin06_addnext_magneticmage_attack_hit�  'next_magneticmage_attack_hit_skin06_addnext_magneticmage_attack_qishou�  *next_magneticmage_attack_qishou_skin06_addnext_ma
    [GameResAlternative2055] binary (89%), first strings: ['GameResAlternative2055', '$mulonggame_table_1', 'budika_attack_01_bullet', '"budika_attack_01_bullet_skin04_add', 'budika_attack_01_hit', 'budika_attack_01_hit_skin04_add', 'budika_attack_01', 'budika_attack_01_skin04_add', 'budika_attack_02_bullet', '"budika_attack_02_bullet_skin04_add', 'budika_attack_02_hit', 'budika_attack_02_hit_skin04_add', 'budika_attack_02', 'budika_attack_02_skin04_add', 'budika_attack_03_bullet', '"budika_attack_03_bullet_skin04_add', 'budika_attack_03_hit', 'budika_attack_03_hit_skin04_add', 'budika_attack_03', 'budika_attack_03_skin04_add']
    [GameResAlternative1695] text-like (94%):
          GameResAlternative1695  -  $mulonggame_table_1 0U      hero_nextbadninja_kuijia_next�  (hero_nextbadninja_kuijia_next_skin04_addhero_nextsuperninja_next�  #hero_nextsuperninja_next_skin04_add nextbadninja_beidong_biaoji_next�  +nextbadninja_beidong_biaoji_next_skin04_add$nextbadninja_beid
    [GameResAlternative619571] text-like (96%):
-         GameResAlternative619571   $mulonggame_table_1 0_      hero_SuperDragon_skin3t	 #hero_superDragon_skin06_Color01_addhero_Dragon_skin3t	 hero_Dragon_skin06_Color01_addBlackDragon_Attack_Hit3t	 +ColorSkin_BlackDragon_Attack_Hit_skin06_addBlackDragon_Attack1_Fire3t	 -ColorSkin_BlackDragon_At
-   [GameResAlternative106312] text-like (93%):
-         GameResAlternative106312�  $mulonggame_table_1 0_      hero_evilgirl_skinH� hero_evilgirl_skin11_addhero_evilgirl_skin_extlowH� hero_evilgirl_skin11_extlow_addselena_sign_2H� selena_sign_2_skin11_addselena_sign_1H� selena_sign_1_skin11_addselena_mag_skill03H� selena_mag_skill03_
+         GameResAlternative619571�  $mulonggame_table_1 0\      hero_SuperDragon_skin3t	 $hero_superDragon_skin06_Colour01_addhero_Dragon_skin3t	 hero_Dragon_skin06_Colour01_addBlackDragon_Attack_Hit3t	 +ColorSkin_BlackDragon_Attack_Hit_skin06_addBlackDragon_Attack1_Fire3t	 -ColorSkin_BlackDragon_
    [GameResAlternative1958] text-like (91%):
          GameResAlternative1958  �  $mulonggame_table_1 0_      hero_SuperDragon_skin�  hero_superDragon_skin07_addhero_Dragon_skin�  hero_Dragon_skin07_addBlackDragon_Attack_Hit�  !BlackDragon_Attack_Hit_skin07_addBlackDragon_Attack1_Fire�  #BlackDragon_Attack1_Fire_skin07_addBlackDragon_At
-   [GameResAlternative1969] text-like (95%):
-         GameResAlternative1969  q  $mulonggame_table_1 0I      next_magneticmage_attack_bullet�  *next_magneticmage_attack_bullet_skin08_addnext_magneticmage_attack_hit�  'next_magneticmage_attack_hit_skin08_addnext_magneticmage_attack_qishou�  *next_magneticmage_attack_qishou_skin08_addnext_ma
    [GameResAlternative2136] text-like (91%):
          GameResAlternative2136  8  $mulonggame_table_1 0e      hero_lie_skinX  hero_lie_skin05_addYin_attack_01X  Yin_attack_01_skin05_addYin_attack_02X  Yin_attack_02_skin05_addYin_attack_03X  Yin_attack_03_skin05_addYin_attack_hitX  Yin_attack_hit_skin05_addYin_lie_attack_hitX  Yin
    [GameResAlternative1957] text-like (91%):
          GameResAlternative1957  .  $mulonggame_table_1 0\      hero_SuperDragon_skin�  hero_superDragon_skin06_addhero_Dragon_skin�  hero_Dragon_skin06_addBlackDragon_Attack_Hit�  !BlackDragon_Attack_Hit_skin06_addBlackDragon_Attack1_Fire�  #BlackDragon_Attack1_Fire_skin06_addBlackDragon_At
-   [GameResAlternative1956] text-like (91%):
-         GameResAlternative1956  .  $mulonggame_table_1 0\      hero_SuperDragon_skin�  hero_superDragon_skin05_addhero_Dragon_skin�  hero_Dragon_skin05_addBlackDragon_Attack_Hit�  !BlackDragon_Attack_Hit_skin05_addBlackDragon_Attack1_Fire�  #BlackDragon_Attack1_Fire_skin05_addBlackDragon_At
+   [GameResAlternative2137] text-like (91%):
+         GameResAlternative2137  �  $mulonggame_table_1 0e      hero_lie_skinY  hero_lie_skin06_addYin_attack_01Y  Yin_attack_01_skin06_addYin_attack_02Y  Yin_attack_02_skin06_addYin_attack_03Y  Yin_attack_03_skin06_addYin_beidongY  Yin_beidong_skin06_addYin_skill03_jin02Y  Yin_skill0
+   [GameResAlternative106311] text-like (93%):
+         GameResAlternative106311�  $mulonggame_table_1 0W      hero_evilgirl_skinG� hero_evilgirl_skin10_addhero_selena_skill02_eyeG� "hero_selena_skill02_eye_skin10_addselena_asa_hitG� selena_asa_hit_skin10_addselena_asa_sign_hitG� selena_asa_sign_hit_skin10_addselena_asa_skill01_hitG� !
+   [GameResAlternative102210] text-like (93%):
+         GameResAlternative102210�  $mulonggame_table_1 0X      next_freya_attack01_aB�  next_freya_attack01_a_skin09_addnext_freya_attack01_bB�  next_freya_attack01_b_skin09_addnext_freya_attack01_cB�  next_freya_attack01_c_skin09_addnext_freya_attack01_hitB� "next_freya_attack01_hit_skin09_ad
+   [GameResAlternative2167] text-like (92%):
+         GameResAlternative2167  <  $mulonggame_table_1 0[      Atlas_SkillIconAdd34_add/S11642w  #Atlas_SkinSkill05_add/S11642_Skin06Atlas_SkillIconAdd33_add/S11610w  #Atlas_SkinSkill04_add/S11610_Skin06Atlas_SkillIconAdd33_add/S11611w  #Atlas_SkinSkill04_add/S11611_Skin06Atlas_SkillIconAdd33_a
+   [GameResAlternative2058] text-like (91%):
+         GameResAlternative2058    $mulonggame_table_1 0`      budika_attack_01_bullet
+        "budika_attack_01_bullet_skin07_addbudika_attack_01_hit
+        budika_attack_01_hit_skin07_addbudika_attack_01
+        budika_attack_01_skin07_addbudika_attack_02_bullet
+        "budika_attack_02_bullet_skin07_addbudika
+   [GameResAlternative1503] binary (90%), first strings: ['GameResAlternative1503', '$mulonggame_table_1', 'hero_zhask_xiaopaotai', '$hero_nextzhask_xiaopaotai_skin02_add', 'hero_zhask_dapaotai', '"hero_nextzhask_dapaotai_skin02_add', 'zhask_changzhu', 'nextzhask_changzhu_skin02_add', 'zhask_skill02_kuang_hero1', '(nextzhask_skill02_kuang_hero1_skin02_add', 'zhask_skill03_jinru1', '#nextzhask_skill03_jinru1_skin02_add', 'zhask_skill03_qishou', '#nextzhask_skill03_qishou_skin02_add', 'zhask_skill02_jiguang_hero1', '*nextzhask_skill02_jiguang_hero1_skin02_add', 'zhask_attack', 'nextzhask_attack_skin02_add', 'zhask_attack_hit', 'nextzhask_attack_hit_skin02_add']
+   [GameResAlternative1504] text-like (91%):
+         GameResAlternative1504  �  $mulonggame_table_1 0Y      hero_zhask_dapaotai�  "hero_zhasknext_dapaotai_skin03_addhero_zhask_xiaopaotai�  $hero_zhasknext_xiaopaotai_skin03_addzhask_attack�  nextzhask_attack_skin03_addzhask_attack_hit�  nextzhask_attack_hit_skin03_addzhask_attack_qisho
+   [GameResAlternative1966] text-like (92%):
+         GameResAlternative1966  �  $mulonggame_table_1 0O      magneticmage_attck_bullet�  $magneticmage_attck_bullet_skin05_addmagneticmage_attck_hit�  !magneticmage_attck_hit_skin05_addmagneticmage_attck_qishou�  $magneticmage_attck_qishou_skin05_addmagneticmage_beidong_hit�  #magneticmage_b
+   [GameResAlternative2174] text-like (91%):
+         GameResAlternative2174  �  $mulonggame_table_1 0[      feiden_attack_01~  feiden_attack_01_skin03_addfeiden_attack_02~  feiden_attack_02_skin03_addfeiden_attack_03~  feiden_attack_03_skin03_addfeiden_attack_04~  feiden_attack_04_skin03_addfeiden_attack_05~  feiden_attack_05_skin
+   [GameResAlternative2214] binary (90%), first strings: ['GameResAlternative2214', '$mulonggame_table_1', 'hero_monixia_weapon01_skin', ' hero_monixia_weapon01_skin03_add', 'hero_monixia_weapon02_skin', ' hero_monixia_weapon02_skin03_add', 'hero_monixia_weapon03_skin', ' hero_monixia_weapon03_skin03_add', 'hero_monixia_weapon04_skin', ' hero_monixia_weapon04_skin03_add', 'hero_monixia_weapon05_skin', ' hero_monixia_weapon05_skin03_add', 'hero_monixia_weapon06_skin', ' hero_monixia_weapon06_skin03_add', 'ixia_attack_01_bullet', ' ixia_attack_01_bullet_skin03_add', 'ixia_attack_01_hit', 'ixia_attack_01_hit_skin03_add', 'ixia_attack_02_hit', 'ixia_attack_02_hit_skin03_add']
    [GameResAlternative2134] text-like (91%):
-         GameResAlternative2134    $mulonggame_table_1 0c      Atlas_SkillIconAdd32_add/S11310V  &Atlas_SkillIconAdd34_add/S11310_Skin01Atlas_SkillIconAdd32_add/S11315V  &Atlas_SkillIconAdd34_add/S11315_Skin01Atlas_SkillIconAdd32_add/S11320V  &Atlas_SkillIconAdd34_add/S11320_Skin01Atlas_SkillIc
+         GameResAlternative2134  �  $mulonggame_table_1 0\      Atlas_SkillIconAdd32_add/S11310V  &Atlas_SkillIconAdd34_add/S11310_Skin01Atlas_SkillIconAdd32_add/S11315V  &Atlas_SkillIconAdd34_add/S11315_Skin01Atlas_SkillIconAdd32_add/S11320V  &Atlas_SkillIconAdd34_add/S11320_Skin01Atlas_SkillIc
 -- hero-name search (well-known names as search words):
    none of the search words occur in this bundle
 
-##### LoadResModule.unity3d   file 7,603,683 bytes   0 objects
+##### LoadResModule.unity3d   file 6,239,907 bytes   0 objects
 types: 
 container paths: 0; first 40:
 -- largest 60 objects (type, name, bytes):
@@ -318,13 +316,407 @@ container paths: 0; first 40:
 -- hero-name search (well-known names as search words):
    none of the search words occur in this bundle
 
-##### Document.unity3d   file 38,513,019 bytes   0 objects
-types: 
-container paths: 0; first 40:
+##### Document.unity3d   file 35,616,707 bytes   927 objects
+types: TextAsset=926, AssetBundle=1
+container paths: 926; first 40:
+   assets/document/xml/guideanimation175012.xml
+   assets/ab/individualcommandel.bytes
+   assets/ab/highfps.bytes
+   assets/document/xml/guideconfig_hero_latebattle_01.xml
+   assets/ab/emoji.bytes
+   assets/ab/process6701guide2.bytes
+   assets/ab/process16801guide3.bytes
+   assets/ab/resreturnplayerlevelconfigpersonal.bytes
+   assets/document/xml/muf_common_test_juchang.bytes
+   assets/ab/hitrateanalysis_spextra.bytes
+   assets/ab/resourceclear.bytes
+   assets/ab/emblemplanrecommend_2023.bytes
+   assets/ab/taptap.bytes
+   assets/document/xml/guideconfig21101.xml
+   assets/document/xml/guideconfig_hero_towerguide.xml
+   assets/ab/fightpowerlevel.bytes
+   assets/ab/gameverylowconfig.bytes
+   assets/ab/gamesettings_rank.bytes
+   assets/document/xml/guideentity99801.xml
+   assets/ab/achievement_new.bytes
+   assets/ab/guideextra.bytes
+   assets/ab/matchtime.bytes
+   assets/document/xml/rankaloneai_retreatbynormal.bson.bytes
+   assets/ab/roomcarddepend.bytes
+   assets/ab/characterinteractnew_2261.bytes
+   assets/ab/memoryoptimizeconfig.bytes
+   assets/document/xml/classicsuiconfig.xml
+   assets/document/xml/guideconfig20601.xml
+   assets/document/xml/towerguideai.bson.bytes
+   assets/ab/matchlivecngameresreplace.bytes
+   assets/document/xml/guideentity50101.xml
+   assets/ab/guideprocess.bytes
+   assets/document/xml/muf_newbie_shooterhitandrun_01.bytes
+   assets/document/xml/guideanimation168013.xml
+   assets/document/xml/operateguide2.xml
+   assets/document/xml/guideanimation17701.xml
+   assets/ab/heroskininteraction.bytes
+   assets/document/xml/muf_guideconfig_hero_towerguide.bytes
+   assets/document/xml/highguide6701.xml
+   assets/ab/resourcegrading.bytes
 -- largest 60 objects (type, name, bytes):
--- TextAssets: 0 (names, first 150):
+   TextAsset       5,617,812  AllLanguageEN
+   TextAsset       1,224,876  UILanguage
+   TextAsset         960,328  Item
+   TextAsset         841,160  ServerPerfByteScore
+   TextAsset         801,236  HeroCostume
+   TextAsset         755,884  BattleSystemConfig
+   TextAsset         592,532  OptimizePreCache
+   TextAsset         560,468  Hero
+   TextAsset         558,708  AvgStory
+   TextAsset         515,816  Guide
+   TextAsset         463,288  ClientPerfByteScore
+   TextAsset         419,336  ShowMessage
+   TextAsset         361,416  PropertyAlternative
+   TextAsset         357,364  AudioShow
+   TextAsset         307,492  OptimizePreCache_GrayTest
+   TextAsset         290,760  ChessModeAICollection
+   TextAsset         269,836  Process6701Guide3
+   TextAsset         229,228  Guide_Splite
+   TextAsset         214,816  ClassicsBattleConfig
+   TextAsset         208,784  SystemConfig
+   TextAsset         203,276  TestMasterBattlePlan
+   TextAsset         196,228  RoleNameIndonesian
+   TextAsset         193,556  RoleNameThai
+   TextAsset         191,276  SystemSurpriseCardHeroRandom
+   TextAsset         173,548  MultiFont
+   TextAsset         171,804  Monster
+   TextAsset         166,020  PersonalRes
+   TextAsset         162,460  PerformanceSkill
+   TextAsset         161,792  GuideClassicsBattleConfig
+   TextAsset         152,584  Process16701Guide1
+   TextAsset         151,320  Process17601Guide1
+   TextAsset         151,084  Process17701Guide1
+   TextAsset         151,072  Process18101Guide1
+   TextAsset         151,072  Process17501Guide1
+   TextAsset         151,072  Process17901Guide1
+   TextAsset         149,828  GuideClassicsBattleConfig3
+   TextAsset         149,828  GuideClassicsBattleConfig2
+   TextAsset         149,648  GuideBattleConfig_1
+   TextAsset         149,648  GuideBattleConfig_2
+   TextAsset         146,868  Process17401Guide1
+   TextAsset         145,076  Process16901Guide1
+   TextAsset         138,036  ShareBackground
+   TextAsset         136,956  TrainBattle
+   TextAsset         126,296  RoleNameJapan
+   TextAsset         124,512  FastTrainBattle
+   TextAsset         124,260  Process16801Guide1
+   TextAsset         124,192  Process17201Guide1
+   TextAsset         124,068  RoleNameRussian
+   TextAsset         122,788  Process17801Guide1
+   TextAsset         119,636  ML_Behaviac3.meta
+   TextAsset         119,568  Hero40Guide1
+   TextAsset         118,608  ShooterTechGuide1
+   TextAsset         116,652  RankBattleConfig
+   TextAsset         115,588  RankAloneAI3.bson
+   TextAsset         114,728  HeroTest
+   TextAsset         114,692  RankAloneAI2.bson
+   TextAsset         114,612  WildGuildAI1.bson
+   TextAsset         114,516  RankAloneAI1.bson
+   TextAsset         108,092  HighGuideTutorAI6803.bson
+   TextAsset         105,544  BattleGuideTipCheck
+-- TextAssets: 926 (names, first 150):
+      55,292  EasterEggAction
+      15,188  IndividualMap
+      11,624  HeroStory
+       9,100  UnUsedBattleConfig
+      40,252  HighGuideAI6803_Alucard_Feeding.bson
+      21,816  GuideConfig21201
+       6,460  ResourceGrading
+     229,228  Guide_Splite
+      17,460  Shop
+         360  ResourceCleanHintCfg
+     307,492  OptimizePreCache_GrayTest
+       8,092  Worldmap
+      31,532  Process1Guide1
+         208  DownloadModulePriority
+       4,392  CharacterInteractNew_2271
+      29,136  SkinCollect
+     151,320  Process17601Guide1
+     560,468  Hero
+       1,084  CommonSkill
+       6,908  TaskNew
+      48,324  HighGuide16801
+         248  HeroActTimelineEvent
+       3,928  EmblemGift
+      25,908  GuideConfig_Hero_JungleBasic_01
+     151,072  Process18101Guide1
+       9,928  GuideAnimationEudora
+         272  ScrambleRankPoint
+      60,856  HighGuide3
+         696  EmblemGift_2023_Test
+       9,892  Muf_GuideConfig_Hero_Magelaning_Renew_01
+         428  FirstSeasonReward
+      15,300  Summon_Wukong_AI.bson
+       6,708  DeviceAstcForbiden
+       6,828  GuideEntity21801
+      39,816  Process131Guide1
+      16,748  Muf_knowledge_tower_52301
+      38,524  HighGuideAI6803_Alice.bson
+      45,628  HighGuide17701
+         484  LevelGrowthBattleSkill
+      21,048  HeroCostumeZzpUsage
+     162,460  PerformanceSkill
+         144  ExtlowShaderAlternative
+      41,676  Process16701Guide3
+       5,040  KnowledgeBookVideo
+      35,896  Muf_Newbie_TankSupportBasic_Renew_01
+      24,228  GuideConfig50201
+       9,736  Email
+      24,232  GuideConfig50301
+       2,220  TeamBadge
+          64  HDpackAtlas
+         540  DefenceWarm
+         112  ChessModeRecommendRank
+       2,228  Muf_knowledge_tower_52001
+       9,344  Muf_GuideConfig_Hero_SupportBasic_01
+         448  WarmSoldierAI.bson
+       6,272  OffLineModeHeroRandomList
+       6,024  Achievement_level
+     419,336  ShowMessage
+     841,160  ServerPerfByteScore
+       7,488  Muf_Summon_Wukong_AI
+      20,348  GuideAnimation168013
+       3,200  Process17601Guide3
+       4,264  GameModeFont
+      24,228  GuideConfig52201
+       1,416  RoadStyle
+      15,048  GuideConfig_Hero_Raphael.bson
+         468  ActHeros
+         880  LoadingEffect
+         108  SkillEffectNameAlternative
+      59,504  RoleNameEN
+      22,760  Muf_Newbie_ShooterSkill_03
+       6,604  CardSubscript
+      74,720  CommonEffect
+       4,928  BaseTowerResAlternative
+       3,192  Process17801Guide3
+         144  FirstSeason
+      86,776  Monster_Mode
+       1,140  SkillIndicatorLoad
+       4,724  Process1Guide2
+      18,648  Muf_Newbie_JuniorGuide
+       4,804  CharacterInteractNew_2291
+      70,708  RobotGuide16801
+          68  HeroCostumeVideo
+         172  Ram_Rank
+      12,788  LuckyTickets
+       1,256  SystemSurpriseCard
+      31,240  GuideConfig20901
+      76,752  RoleNameItalian
+         384  HeroCultivateSubLevel
+         384  DLAILocalDeviceBW
+     152,584  Process16701Guide1
+      20,348  GuideAnimation172013
+      18,792  GuideConfig_Hero_Shooterlaning2.bson
+         156  LiveAudienceLvPrivilege
+      82,900  ShaderAddUsage
+         304  FillLane
+      36,712  HeroTips
+     151,084  Process17701Guide1
+      16,312  Process16801Guide2
+      26,084  GuideConfig22701
+       4,492  Process6701Guide2
+       3,488  GameVeryLowConfig
+         136  RoadRadarLen
+       1,112  ShareInfo
+     558,708  AvgStory
+       1,956  SkillAddition
+       1,456  BattleSkill
+         168  NameColor
+       5,656  AllPlayerSingleMatchLevelShow
+       4,632  RuleAssetConfigure
+      91,544  BattleGuideTip
+         952  ResourceClear
+         540  SquadHierarchy
+         264  ResourceSkinAutoClearIntroduce
+         732  RoadStyleTitle
+         572  PerformanceScore
+       9,092  GuideAnimation175013
+         684  GuideConfig_Hero_Kinestheticlearning_01.bson
+      31,180  HighGuide16903
+       6,348  ResourceActContent
+         684  SkillNameAlternative
+      68,620  RobotGuide17401
+      25,892  GuideConfig22201
+       1,644  RankAloneAI_Communication_TowerDown.bson
+       6,980  CollectionItem
+       1,964  ResReturnPlayerLevelConfigPersonal
+         728  ArenaRankshow
+     166,020  PersonalRes
+      25,752  GuideConfig_Hero_TowerGuide
+         872  RoomCardMapMode
+      11,116  NewbieTowerGuide1
+      13,912  GuideAnimationHigh121
+      15,756  Process17701Guide2
+       9,912  GuideAnimationShoot
+       1,792  TeamupGroupTag
+       6,204  Muf_knowledge_tower_52101
+       6,212  SystemLegendaryTask
+         744  RoadRankshow
+       3,256  EmbedTask
+       4,744  Process131Guide2
+         112  TeamupGroupHead
+       2,756  BehaviorTreeWeight
+       2,236  Muf_knowledge_Recover_51001
+      12,892  GuideEntity21701
+      19,300  RankAloneAI_RetreatByTower2.bson
+     124,512  FastTrainBattle
+     114,692  RankAloneAI2.bson
+       2,656  BattleSignalMessage
+       6,936  Muf_OccupiedPointAI
+       8,664  GuideAnimation175012
 -- samples of the 25 biggest TextAssets:
+   [AllLanguageEN] text-like (98%):
+         AllLanguageEN   |�U $mulonggame_table_1 6]�    �EI t�U 	Chapter I
+      Chapter IIChapter III
+      Chapter IV	Chapter VBest Newcomer
+      Graduated!Junior PlayerChest! Chest!	Stand OutSenior PlayerEarlThumbs-ups!Bronze EmblemJunior ChallengerIntermediate Challenger	Hey, Boy!MarquisBattlefield Vete
+   [UILanguage] text-like (91%):
+      
+         UILanguage  �� $mulonggame_table_1 2-f     !   m� -f  UI_Account_Label_Account!   UI_Account_Label_Binding!   UI_Account_Label_Change!   UI_Account_Label_AccountID!   UI_Account_Label_Terms!   UI_Account_Label_Secret!   UI_Account_Label_Status!   UI_Account_m_zLabel_Suggest!   UI_Acc
+   [Item] binary (23%), first strings: ['Item9', '$mulonggame_table_1', '17823', '13059', '17824t', '13060', '17825u', '13061', '17826v', '13062', '17827w', '13063', '17827w', '13063', '17828p', '13064', '17829q', '13065', '17830', '21861']
+   [ServerPerfByteScore] binary (90%), first strings: ['ServerPerfByteScore', '$mulonggame_table_1', '08A 08A', 'Hardware: MT6753', 'Mali-T720', '10or E."Hardware: Qualcomm Technologies, Inc MSM8937"', 'Adreno (TM) 505', '10or G."Hardware: Qualcomm Technologies, Inc MSM8953"', 'Adreno (TM) 506q', '1180A 1180A', 'Hardware: MT6735', 'Mali-T720', '14 pro 14 pro', 'Hardware: MT6580M', 'Mali-400 MP', '360 1607-A010"Hardware: Qualcomm Technologies, Inc MSM8976SG"', 'Adreno (TM) 510', '360 1707-A01-"Hardware: Qualcomm Technologies, Inc SDM630"', 'Adreno (TM) 508j', '360 1711-A01."Hardware: Qualcomm Technologies, Inc MSM8940"']
+   [HeroCostume] binary (78%), first strings: ['HeroCostume', '$mulonggame_table_1', '33s?fff?', 'hero_gongjianshou_skin', 'Hero011', '&gongjianshou_skin_ctl_guangdian001_add#gongjianshou_skin_ctl_lagong001_add!gongjianshou_skin_ctl_luodi01_add!gongjianshou_skin_ctl_luodi03_add', 'gongjianshou_skin_ctl_qiliu_add&gongjianshou_skin_ctl_shejian001_1_add&gongjianshou_skin_ctl_shejian001_2_add&gongjianshou_skin_ctl_shejian001_3_add$gongjianshou_skin_ctl_shejian002_add$gongjianshou_skin_ctl_shejian003_add', 'gongjianshou_skin_ctl_smoke_add', 'Play_show_1011', 'Atlas_Hero_Head/HeroHead001', '16892', 'jhttps://mt-test.jackxun.net/video/heroskin/1-1011.mp4;https://mt-test.jackxun.net/video/banpick/1-1011.mp4', '33s?fff?', 'hero_gongjianshou_skin01_add', 'Hero012_add', '(war2gongjiashou_cityaction_01_guazai_add&war2gongjiashou_cityaction_01_foot_add', 'Play_show_1012%Atlas_SkinHeadIcon_add/SkinHead001_01', '24627;29907;17126', '16892', 'jhttps://mt-test.jackxun.net/video/heroskin/1-1012.mp4;https://mt-test.jackxun.net/video/banpick/1-1011.mp4']
+   [BattleSystemConfig] text-like (100%):
+         BattleSystemConfig  �� PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxyb290Pg0KDQogIDwhLS0gZkxvc2Ug6KGo56S65Ye65ZSu6KOF5aSH6buY6K6k5Zue5pS26YeR6ZKx5q+U546H6buY6K6k5YC877yM6Z2e6buY6K6k5YC85Zyoc2hvcOihqOmFjee9ru+8m3VpTm90TG9zZVRpbWUg6KGo56S65YmNTuenkuWOn+S7t+WHuuWUruijheWkhyAtLT4NCiAgPEFT
+   [OptimizePreCache] binary (2%), first strings: ['OptimizePreCache{', '$mulonggame_table_1', 'chargingshooter_attack_01!', 'chargingshooter_attack_fire9', 'chargingshooter_attack_fire02Q', 'chargingshooter_attack_fire03i', 'chargingshooter_attack_hit', 'chargingshooter_attack_weiyi', 'chargingshooter_biaoji', 'chargingshooter_biaoji01', 'chargingshooter_biaoji02', 'chargingshooter_biaoji03', 'chargingshooter_biaoji05', 'chargingshooter_skill01)', 'chargingshooter_skill01_hitA', 'chargingshooter_skill02Y', 'chargingshooter_skill03_bulletq', ' chargingshooter_skill03_bullet01', 'chargingshooter_skill03_fire', 'chargingshooter_skill03_hit']
+   [Hero] binary (19%), first strings: ['HeroH', '$mulonggame_table_1', 'hero_gongjianshou', "'Play_vo_1011_move|Play_vo_1011_move_atk", 'Play_vo_1011_dead', 'hero_fuwang', 'Play_vo_1021_move', 'Play_vo_1021_dead', 'hero_shikongjianhao', "'Play_vo_1031_move|Play_vo_1031_move_atk", 'Play_vo_1031_dead', 'hero_aliceq=J?', "'Play_vo_1041_move|Play_vo_1041_move_atk", 'Play_vo_1041_dead', '2/30430', 'hero_nana', "'Play_vo_1051_move|Play_vo_1051_move_atk", 'Play_vo_1051_dead', 'hero_snow', "'Play_vo_1061_move|Play_vo_1061_move_atk"]
+   [AvgStory] binary (54%), first strings: ['AvgStorya', '$mulonggame_table_1', '6bg:avg_bg_kaichang_add:alpha=0|fade:0:0:1:0.3|wait:0.3', 'Otitle:fadeIn=0.5#fontSize=24|sfx:bgm_Galgame_S29:Play_bgm_Galgame_S29_Maintheme/', 'title:fadeIn=0.5#fontSize=240', 'begin:delay=31', 'fade:0:1:0:0.3|wait:0.3', 'Ztext:0|bg:avg_bg_chahua01_add:alpha=0|sfx:sfx_Galgame_S29_1_1:Play_sfx_Galgame_S29_1_1_001', '-fade:0:0:1:1|scale:0:1.5:3.5:inOutSine|wait:3', '&text:0|bg:avg_bg_chahua01b_add:alpha=0', '-fade:0:0:1:1|scale:0:1.1:1.5:outSine|wait:1.5', '-[ffe69f]', 'text:1:32', 'text:1:33', '......', 'text:1:34', '4text:0|vfx:FX_UI_AVG_MiaoZhun_01_add:screen|wait:3.5', ')text:0|vfx:FX_UI_AVG_MiaoZhun_01_add:hide', '"text:0|bg:avg_bg_ext05_add:alpha=0', 'fade:0:0:1:0.5|wait:0.5']
+   [Guide] binary (28%), first strings: ['Guide', '$mulonggame_table_1', 'Play_ui_baseborn/0/1', 'UI_Guide', 'm_Sprite_BgBlack', 'Play_Voice_Guide_Rachel_01/2', 'Label_GoOn', 'UI_JoyStick', 'm_Sprite2', 'jiaocheng_zhishi2', 'jiaocheng_luxian_link%', 'Play_Voice_Guide_Rachel_03', 'Play_Voice_Guide_Rachel_04/4/1', 'Play_Voice_Guide_Rachel_05/0/1', 'UI_KeySkill', 'm_BOTTON/SC_CommonATK0', 'Play_Voice_Guide_Rachel_20', 'NUI_Guide#UI_GuideText03/m_Label_Text03;UI_KeySkill#SC_CommonATK0;240;2;-104;33', 'UI_KeySkill7m_SkillPosA_3/SC_NormalUse0/SkillAdd_Guide_0/AddSkill_0', 'Play_Voice_Guide_Rachel_07']
+   [ClientPerfByteScore] binary (89%), first strings: ['ClientPerfByteScore', '$mulonggame_table_1', 'Galaxy A15', 'Hardware : MT6753', 'Mali-T720', '15 Pro 15 Pro', 'Hardware : MT6580M', 'Mali-400 MP', '15promax 15promax', 'Hardware : MT6737', 'Mali-T720', '360 1801-A01."Hardware : Qualcomm Technologies, Inc SDM660"', 'Adreno (TM) 512', 'A10 Pro A10 Pro', 'Hardware : MT6750V/C', 'Mali-T860n', 'A15 A15', 'Hardware : MT6735P', 'Mali-T720w', 'A15 Max A15 Max']
+   [ShowMessage] binary (18%), first strings: ['ShowMessage', '$mulonggame_table_1']
+   [PropertyAlternative] binary (82%), first strings: ['PropertyAlternative', '$mulonggame_table_1', ' Atlas_LegendaryPath01_add/Level5', 'Atlas_LegendaryPath01_add/Teach', '#Atlas_LegendaryPath01_add/ClassWin2', 'Atlas_LegendaryPath01_add/Box', ' Atlas_LegendaryPath01_add/Level7', '#Atlas_LegendaryPath01_add/ClassWin5', '"Atlas_LegendaryPath01_add/NewHero5', ' Atlas_LegendaryPath01_add/Click5', '!Atlas_LegendaryPath01_add/Emblem5', 'Atlas_LegendaryPath01_add/Rank1', '"Atlas_LegendaryPath01_add/RankWin5', 'Atlas_LegendaryPath01_add/Mvp1', '"Atlas_LegendaryPath01_add/NewHero7', ' Atlas_LegendaryPath01_add/Level9', 'Atlas_LegendaryPath01_add/Group', '!Atlas_LegendaryPath01_add/Level10', '#Atlas_LegendaryPath01_add/RankWin15', 'Atlas_LegendaryPath01_add/Mvp3']
+   [AudioShow] binary (72%), first strings: ['AudioShow', '$mulonggame_table_1', 'Play_show_vo_1016_01', 'Play_vo_1016_move_01', 'Play_vo_1016_move_02', 'Play_vo_1016_move_03', 'Play_vo_1016_move_04', 'Play_vo_1016_move_05', 'Play_vo_1016_move_06', 'Play_vo_1016_move_07', 'Play_vo_1016_move_08', 'Play_vo_1016_move_09', 'Play_vo_1016_move_10', 'Play_vo_1016_move_11', 'Play_vo_1016_move_12', 'Play_vo_1016_ult_01', 'Play_vo_1016_ult_02', 'Play_vo_1016_dead_01', 'Play_vo_1016_dead_02', 'Play_show_vo_1036_01']
+   [OptimizePreCache_GrayTest] binary (1%), first strings: ['OptimizePreCache_GrayTest', '$mulonggame_table_1', 'war2gongjianshou_Attack_Bullet!', ' war2gongjianshou_Attack_Bullet029', 'war2gongjianshou_Attack_Fire01Q', 'war2gongjianshou_Attack_keep_00i', 'war2gongjianshou_Attack_keep_01', 'war2gongjianshou_Attack_keep_02', 'war2gongjianshou_Attack_keep_03', 'war2gongjianshou_Attack_keep_04', 'war2gongjianshou_Attack_keep_05', 'war2gongjianshou_Hit', 'war2gongjianshou_Skill00_keep', '!war2gongjianshou_Skill01_Bullet01)', '!war2gongjianshou_Skill01_Bullet02A', 'war2gongjianshou_Skill01_FireY', 'war2gongjianshou_Skill01_Fire02q', 'war2gongjianshou_Skill01_Keep', 'war2gongjianshou_Skill02_Bomb', '!war2gongjianshou_Skill02_Bullet01']
+   [ChessModeAICollection] binary (46%), first strings: ['ChessModeAICollection', '$mulonggame_table_1']
+   [Process6701Guide3] binary (29%), first strings: ['Process6701Guide3', '$mulonggame_table_1', 'jiaocheng_dibiao_2', 'jiaocheng_dibiao_2', 'jiaocheng_dibiao_2', '10002', '10003', '10004', '10008', '10030', '10031', '10032', '10033', '100001', '100005', 'jiaocheng_dibiao_2', 'jiaocheng_dibiao_2', 'jiaocheng_dibiao_2', 'jiaocheng_dibiao_2', 'jiaocheng_dibiao_2']
+   [Guide_Splite] binary (26%), first strings: ['Guide_SpliteU', '$mulonggame_table_1', 'UI_Guide', 'm_Sprite_BgBlack', 'UI_JoyStick', 'm_Sprite2', 'UI_KeySkill', 'm_BOTTON/SC_CommonATK0', 'UI_KeySkill7m_SkillPosA_3/SC_NormalUse0/SkillAdd_Guide_0/AddSkill_0', 'UI_KeySkill3m_SkillPosA_3/SC_NormalUse0/SC_NormalUse_ClickBtn_0', 'UI_KeySkill7m_SkillPosB_3/SC_NormalUse1/SkillAdd_Guide_1/AddSkill_1', 'UI_KeySkill3m_SkillPosB_3/SC_NormalUse1/SC_NormalUse_ClickBtn_1', 'UI_KeySkill', 'm_BOTTON/SC_CommonATK0', 'UI_KeySkill7m_SkillPosA_3/SC_NormalUse0/SkillAdd_Guide_0/AddSkill_0', 'UI_BattleRecEquip', 'm_button_RecEquip01', 'UI_KeySkill7m_SkillPosC_3/SC_NormalUse2/SkillAdd_Guide_2/AddSkill_2', 'UI_BattleRecEquip', 'm_button_RecEquip01']
+   [ClassicsBattleConfig] text-like (96%):
+         ClassicsBattleConfigG <root>
+      	<!--
+      		<SBornPos iId="1" fPosX="-47.77" fPosZ="0" fRotY="90"/>
+      		<SBornPos iId="2" fPosX="-48.7" fPosZ="1.3" fRotY="90"/>
+      		<SBornPos iId="3" fPosX="-48.7" fPosZ="-1.3" fRotY="90"/>
+      		<SBornPos iId="4" fPosX="-50.55" fPosZ="0.76" fRotY="90"/>
+      		<SBornPos iId="5" f
+   [SystemConfig] text-like (100%):
+         SystemConfig|/ PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJvb3Q+CgoKICA8VkhpdFNoYXJkZXJDb2xvciBpUj0iNTAiIGlHPSI1MCIgaUI9IjUwIiBpTGFzdFRpbWU9IjEwMDAiIC8+CiAgPFZMaXN0ZW5lckNvbmZpZyBmTWF4RGlzdGVuY2U9IjgiIC8+CiAgPCEtLSBmVHVyblNwZWVkOui9rOi6q+mAn+W6pigw6KGo56S656Gs5YiHKSAvIHNSZWxpdmVFZmZl
+   [TestMasterBattlePlan] binary (54%), first strings: ['TestMasterBattlePlan', '$mulonggame_table_1', 'Odist/face/57039/44/85/1475488544_0_new_27e86911-aabf-479d-8ea0-3ffe4626d232.jpg', 'jenny 04i', 'Ndist/face/57068/1/51/1512785101_7_new_108d0040-4222-4ba5-9557-ac046e51e362.jpg', 'gl_3nk', 'Odist/face/57072/88/52/1510075288_0_new_faf28c98-c6e0-4343-b714-29321165c770.jpg\\', 'yellow_flashu', 'Ndist/face/57010/75/99/352389975_3_new_81109a49-fafc-40e1-a055-1a37ecc588b7.jpg', 'Solo levelinge', 'Odist/face/57062/88/22/1516682288_0_new_afd4bb13-de8e-40c4-b5cf-86c6c5bbba6a.jpg', 'Me Mee', 'Odist/face/57051/55/24/1140112455_9_new_0e563619-ec4a-4c00-bf39-3ae9b3e07350.jpg2', 'yoyok', 'Ndist/face/57005/42/5/1273210542_2_new_d8b21ecd-69bb-4eb5-aa35-7ab7a7e69228.jpg', '*Myanmar Pyi Myia *f', 'Odist/face/57068/45/69/1468596945_0_new_e8bc90bc-e172-40f9-ac85-52daf06e7cdc.jpg-', 'Odist/face/57052/88/80/1233198088_9_new_63120fa6-10a8-41d7-8ee3-e19bae49c0df.jpg', 'Odist/face/57063/77/11/1422201177_1_new_31866728-7e5a-4df3-96bb-cd5fb141622f.jpg', 'TOP ONE THAMUZ USERk']
+   [RoleNameIndonesian] binary (40%), first strings: ['RoleNameIndonesian', '$mulonggame_table_1', 'Abigail', 'adesta', 'Adinda', 'adithia', 'Aditya', 'adrian', 'ahmad', 'Aisyah', 'akmal', 'Amalia', 'Amanda', 'Amelia', 'Andra', 'andre', 'Andreas', 'Andri', 'angela', 'Angga']
+   [RoleNameThai] binary (11%), first strings: ['RoleNameThai', '$mulonggame_table_1', '*1000', '*1001', '*1002', '*1003', '*1004', '*1005', '*1006', '*1007', '*1008', '*1009', '*1010', '*1011', '*1012', '*1013', '*1014', '*1015', '*1016', '*1017']
+   [SystemSurpriseCardHeroRandom] binary (37%), first strings: ['SystemSurpriseCardHeroRandom', '$mulonggame_table_1', '43;60;53;107;31;40;18;12;94;27;114;50;105;65;100;13;16;64;45;121;89;22;90;61;108;24;38;72;69;74;73;46;88;39;116;11;80;79;5;71;109;52;15;26;66;25;42;36;63;113;33;91;111;115;96;7;8;51;68;77;30;119;75;86;57;84;101;23;110;122;56;95;3;41;62;85;21;58;67;118;98;28;97;34;47;48;112;37;55;17;93;76;83;106;49;92;14;20;32;59;81;102;103;54;123;78;70;6;120;10;35;4;44;82;104;2;29;87;19;99;9;117', '28;58;83;99;7;8;117;67;47;123;73;39;30;21;108;84;4;122;81;51;54;11;113;85;79;23;19;120;87;35;22;109;59;3;9;13;103;82;69;29;17;116;97;37;80;88;118;98;56;42;14;95;104;72;106;89;34;77;20;70;44;10;112;49;102;6;78;55;64;92;68;32;41;24;45;71;62;53;93;26;111;76;40;48;16;121;100;94;33;25;110;27;107;65;90;12;114;75;101;74;96;119;86;60;63;91;57;115;105;15;18;61;5;52;43;66;36;1;46;31;50;38', '54;21;85;51;122;79;113;67;47;7;24;58;77;84;121;97;123;17;42;39;69;103;30;109;16;56;8;108;100;99;120;26;15;18;98;95;68;2;82;11;63;116;71;114;80;37;118;94;75;52;36;28;13;66;25;89;83;105;23;35;65;119;44;115;96;5;22;117;40;33;29;91;10;31;27;46;6;38;9;53;101;50;110;43;107;57;86;1;90;12;72;93;73;78;87;60;61;4;48;81;88;32;74;55;45;64;62;19;112;111;92;14;102;76;104;34;20;70;49;41;106;59', '106;59;81;117;87;99;104;116;70;2;118;88;19;34;49;9;41;109;14;76;20;7;35;102;56;8;80;55;68;33;112;11;92;42;72;108;67;39;71;28;73;32;111;22;84;29;78;48;58;82;37;62;83;47;57;86;90;54;51;122;96;46;93;113;98;10;45;21;75;103;110;123;120;6;85;101;61;91;30;44;95;25;17;115;63;23;69;15;52;36;66;119;5;64;74;97;38;77;79;16;3;26;107;27;60;12;50;43;1;89;94;24;40;31;53;114;65;13;105;100;18;121', '66;115;52;36;86;38;57;15;61;91;101;46;119;33;96;75;71;23;63;68;25;110;76;50;48;80;42;116;93;62;56;55;94;121;32;27;118;107;112;18;6;92;109;10;1;24;53;14;31;102;78;44;105;73;90;65;100;26;43;106;74;40;12;87;11;41;114;13;3;60;70;49;79;34;69;104;20;16;8;111;21;89;84;122;4;17;51;9;77;47;30;64;97;19;39;103;82;83;29;58;54;120;85;95;59;108;113;37;28;45;67;98;123;117;2;35;81;99;88;72;7;22', '10;44;93;92;78;49;32;62;70;20;48;41;19;9;87;111;104;102;74;14;112;76;55;35;117;34;29;82;120;59;57;26;106;110;95;101;63;86;37;75;36;119;99;98;115;91;5;90;52;66;38;15;54;96;77;103;123;81;4;23;25;72;33;97;3;2;46;118;83;24;64;85;61;28;80;27;11;71;17;68;58;45;67;121;16;47;56;21;84;116;122;50;88;65;51;30;22;1;42;31;69;100;79;8;113;18;60;109;105;73;40;7;94;43;53;13;39;108;12;114;107;89', '58;108;67;39;51;122;21;113;99;79;2;85;47;84;54;8;69;3;30;109;22;28;11;116;42;117;123;83;4;88;17;72;56;73;103;97;118;81;16;24;13;89;98;80;94;45;77;114;100;95;37;18;40;120;64;35;105;53;107;27;12;68;121;82;43;60;65;31;87;1;9;90;71;29;59;50;26;23;106;19;33;111;34;104;46;25;15;44;74;20;14;112;63;10;70;55;49;41;61;96;102;75;52;6;78;66;36;38;92;115;91;5;32;119;93;62;86;110;101;76;57;48', '58;39;109;28;2;116;7;73;108;42;80;51;83;84;122;69;113;56;21;47;67;30;23;68;3;79;4;118;71;24;99;13;53;11;107;17;89;85;33;22;15;25;54;90;63;64;117;40;87;46;94;75;50;52;88;96;66;12;97;36;16;27;1;81;31;115;91;5;18;105;119;43;61;38;103;86;101;72;123;114;106;110;57;45;100;60;59;14;120;121;9;104;55;65;19;34;95;35;26;112;76;41;102;93;48;70;49;32;62;111;98;92;77;20;74;10;78;6;37;82;44;29', '10;117;19;6;44;87;20;49;92;78;70;93;104;41;35;62;32;111;14;102;59;112;34;48;82;29;55;99;76;74;81;106;120;37;4;95;98;54;26;123;2;72;103;110;77;57;67;118;11;90;101;88;85;63;47;75;83;84;86;97;21;17;28;58;119;7;36;45;3;91;51;122;22;115;56;5;108;64;52;96;116;80;30;39;33;15;66;38;113;23;16;25;109;27;8;68;69;79;71;61;46;42;24;73;121;65;60;1;100;50;105;94;40;12;31;43;18;114;13;53;107;89', '6;44;93;92;78;20;49;19;62;9;70;32;48;41;111;87;14;104;102;112;74;35;55;76;34;117;29;82;59;120;26;106;57;37;95;110;63;101;75;98;86;36;99;119;81;54;91;115;90;103;77;5;123;52;15;4;66;38;96;72;25;2;23;118;97;3;33;83;24;85;80;11;28;46;64;17;61;45;16;27;67;88;47;21;58;68;71;84;56;121;51;122;22;116;65;50;30;113;42;7;1;8;79;69;31;109;100;105;18;39;73;40;108;60;94;43;12;13;53;114;107;89', '79;108;67;85;123;77;39;22;99;27;54;51;21;94;7;122;37;47;121;100;16;58;30;117;103;82;98;72;84;65;2;13;45;116;4;114;29;97;61;88;40;60;95;28;69;120;80;113;81;3;107;83;71;118;17;109;12;26;105;43;42;1;8;31;18;89;9;106;73;87;35;59;68;64;56;5;53;33;38;91;44;23;50;52;57;115;66;101;86;96;25;46;74;110;119;34;104;112;10;19;111;36;14;76;6;70;55;90;15;20;75;78;62;41;92;48;49;32;102;93;24;63', '43;1;107;60;53;31;40;18;94;114;27;100;65;105;13;50;121;89;45;64;16;22;108;61;69;72;73;88;24;90;39;38;79;11;74;46;109;116;71;30;80;7;113;5;42;8;51;77;26;25;52;66;84;15;122;111;33;91;115;23;68;96;36;67;63;119;28;58;95;86;85;101;98;21;57;83;3;97;75;47;37;56;110;17;123;81;118;34;41;103;112;62;59;55;54;106;2;14;20;4;48;99;120;35;82;49;102;76;29;92;93;70;32;78;6;19;44;10;104;117;87;9', '53;40;18;43;100;121;60;114;107;94;1;65;31;12;89;105;79;27;73;83;28;50;58;30;108;11;23;69;39;64;22;16;24;2;45;61;8;123;7;77;47;113;3;51;122;97;38;67;21;71;85;84;17;5;72;80;46;109;88;25;66;42;98;103;52;115;26;95;91;119;54;116;15;37;96;36;120;68;99;33;74;86;101;90;82;63;57;29;75;56;110;35;81;111;118;44;14;34;48;62;55;112;6;19;117;93;10;32;41;59;106;4;78;20;76;92;70;102;49;9;87;104', '34;55;112;55;19;102;48;92;49;62;93;10;76;6;70;78;32;104;59;9;41;44;87;111;81;106;117;57;35;74;29;101;4;110;86;63;119;75;88;115;91;83;23;36;120;82;5;26;2;61;90;38;66;52;37;96;118;33;28;25;80;15;99;73;123;46;98;95;72;45;71;64;68;56;11;103;84;116;77;8;54;58;22;109;47;50;24;30;21;16;42;60;1;27;53;65;12;3;7;43;31;67;40;107;13;97;108;39;17;51;122;85;94;105;69;18;89;121;114;79;100;113', '36;52;66;91;5;46;115;33;75;38;57;96;86;101;119;63;61;68;71;23;25;110;80;42;50;76;116;56;24;48;93;90;3;109;118;62;32;26;18;107;6;55;10;78;8;16;31;121;92;44;106;73;1;94;27;74;17;105;41;53;112;87;102;100;14;40;51;69;70;104;21;111;43;122;49;114;113;97;12;79;84;4;89;77;47;65;13;54;85;20;34;60;120;95;103;64;11;58;9;39;30;19;82;83;28;98;67;35;59;108;29;37;45;7;123;2;117;81;72;22;99;88', '22;27;45;72;77;90;1;64;95;26;31;85;107;94;40;100;43;18;114;80;54;98;113;12;88;105;37;65;60;24;11;121;3;53;74;120;103;123;108;89;51;13;82;50;116;97;111;79;7;39;69;35;21;122;67;29;81;42;109;17;15;61;118;84;106;47;58;75;25;56;46;52;38;68;8;59;63;36;5;66;33;71;73;30;28;104;83;110;44;91;41;96;10;117;115;57;62;6;9;119;112;4;2;34;101;99;86;93;55;78;23;20;76;92;14;49;70;32;87;102;19;48', '3;85;54;21;79;51;122;67;113;7;47;123;39;84;58;99;77;30;103;97;121;108;69;42;11;82;2;98;109;56;8;37;100;24;120;95;117;68;16;116;18;118;28;114;35;26;71;83;22;94;29;13;15;80;65;89;105;25;9;4;52;75;66;44;81;63;36;33;96;119;72;23;40;5;115;88;91;27;87;46;10;31;43;6;101;73;53;50;60;38;110;86;107;12;57;45;61;1;78;19;90;55;106;93;59;112;32;111;104;64;34;48;74;70;20;92;14;76;102;62;49;41', '53;43;114;60;121;1;31;40;100;107;94;65;105;12;13;50;27;89;79;16;69;24;38;108;45;64;61;3;77;46;22;39;71;51;30;122;52;66;113;5;11;15;115;85;21;97;90;36;17;67;7;119;91;42;96;72;109;25;73;84;74;47;26;63;68;33;88;54;103;98;101;95;23;86;123;116;8;75;57;58;37;56;80;110;120;111;82;28;83;118;99;29;48;35;44;2;55;81;62;41;93;6;10;76;112;34;78;32;106;92;102;70;20;14;49;4;9;117;59;19;87;104']
+   [MultiFont] text-like (93%):
+      	   MultiFont   ץ $mulonggame_table_1 2�     l� m_Label_Titlem_Label_Name01m_Label_TitleLabel_Title	Label_TipLabel_TitleLabel_Title111"Label_Titlem_Label_Go01Label_Have01m_Label_Go02m_Label_PrePricem_Label_NowPriceLabel_Have02m_Label_Go03m_Label_PrePrice03m_Label_NowPrice0
 -- hero-name search (well-known names as search words):
-   none of the search words occur in this bundle
+   'Alucard': in 4 object(s)
+      TextAsset 'HighGuideAI6803_Alucard_Feeding.bson' (40,252 bytes) as utf8 at offset 20
+      text: $...HighGuideAI6803_Alucard_Feeding.bson............. .HighGuideAI6803_Alucard_Feeding...Battle::RankAloneAgen
+            hex : 47 75 69 64 65 41 49 36 38 30 33 5f 41 6c 75 63 61 72 64 5f 46 65 65 64
+      TextAsset 'WarmBattleRobot' (69,104 bytes) as utf8 at offset 29948
+      text: ..5001/0/37/6863700_0.jpg......p......KrisztyJ...r....5001/0/37/7803700_0.jpg......p......Alucard TIK TOK)...s....5001/0/37/7803700_1.jpg......p......WITH JEK WE LOSE)...t....5001/
+            hex : 00 00 00 0a a9 70 07 9c 08 00 00 0f 41 6c 75 63 61 72 64 20 54 49 4b 20
+      TextAsset 'AIParamConfig' (10,776 bytes) as utf8 at offset 589
+      text: deAI6803_Miya" sSubTree="RankAloneAI_RetreatByTower"/>....<SBhTree sName="HighGuideAI6803_Alucard_Feeding" sSubTree="RankAloneAI_RetreatByTower;RankAloneAI_Retreat"/>....<SBhTree s
+            hex : 47 75 69 64 65 41 49 36 38 30 33 5f 41 6c 75 63 61 72 64 5f 46 65 65 64
+   'Saber': in 6 object(s)
+      TextAsset 'SkinCollect' (29,136 bytes) as utf8 at offset 60
+      text: ....SkinCollect..q..$mulonggame_table_1.2........jl...Atlas_Saber01_add/saber.Atlas_Saber01_add/saber.Atlas_Saber01_add/saber.Atlas_Saber01_add/saber.
+            hex : 00 6a 6c 00 00 17 41 74 6c 61 73 5f 53 61 62 65 72 30 31 5f 61 64 64 2f
+      TextAsset 'RoleNamePOR' (77,664 bytes) as utf8 at offset 70270
+      text: o.........Rui.........Rute.........Ryuran.........Sa.........Sabas.........Sabela.........Saber.........Sabre.........Sagers.........Saggi.........Saiter.........Sala.........Sales
+            hex : 65 6c 61 02 00 00 00 de 02 00 00 05 53 61 62 65 72 02 00 00 00 df 02 00
+      TextAsset 'HeroCostume' (801,236 bytes) as utf8 at offset 23424
+      text: ..c.................6._.......................?..Y?.hero_shikongjianhao_skin08_add..%hero_Saber_skin08_high_Colour01_1_add.03_Saber_Skin08_body.%hero_Saber_skin08_high_Colour01_2_a
+            hex : 5f 61 64 64 03 02 25 68 65 72 6f 5f 53 61 62 65 72 5f 73 6b 69 6e 30 38
+   'Balmond': in 24 object(s)
+      TextAsset 'Process17601Guide1' (151,320 bytes) as utf8 at offset 11838
+      text: .......................(...................@..2.0...........................Play_VO_Guide_Balmond_01T.....m_label_tower.27005............".[...D....Y.....H...*....H.....y.....Y.T..
+            hex : 61 79 5f 56 4f 5f 47 75 69 64 65 5f 42 61 6c 6d 6f 6e 64 5f 30 31 54 00
+      TextAsset 'Process18101Guide1' (151,072 bytes) as utf8 at offset 11614
+      text: .......................(...................@..2.0...........................Play_VO_Guide_Balmond_01T.....m_label_tower.27005............".[...D....Y.....H...*....H.....y.....Y.T..
+            hex : 61 79 5f 56 4f 5f 47 75 69 64 65 5f 42 61 6c 6d 6f 6e 64 5f 30 31 54 00
+      TextAsset 'Process131Guide1' (39,816 bytes) as utf8 at offset 30274
+      text: .......................(..................`@..2.1...........................Play_VO_Guide_Balmond_01Q.....m_label_tower.27005..............Y...&....Y...&....Y...&.H.....y..H...*...
+            hex : 61 79 5f 56 4f 5f 47 75 69 64 65 5f 42 61 6c 6d 6f 6e 64 5f 30 31 51 00
+   'Layla': in 121 object(s)
+      TextAsset 'Process17601Guide1' (151,320 bytes) as utf8 at offset 1463
+      text: ..............(A......1.jiaocheng_zhishi2.jiaocheng_luxian_link......2.137..Play_VO_Guide_Layla_11P.....m_label_shoot.27000..............Y.....H...*....H.....y.....Y.T.....wW......
+            hex : 61 79 5f 56 4f 5f 47 75 69 64 65 5f 4c 61 79 6c 61 5f 31 31 50 00 00 00
+      TextAsset 'HighGuide16801' (48,324 bytes) as utf8 at offset 1208
+      text: .<SMapInfoItem iType="0" sName="tutorial"/>....<SMapInfoItem iType="0" sName="tutorial_LA_Layla"/>....<SMapInfoItem iType="0" sName="tutorial_LA_Alpha"/>....<SMapInfoItem iType="1"
+            hex : 74 75 74 6f 72 69 61 6c 5f 4c 41 5f 4c 61 79 6c 61 22 2f 3e 0d 0a 09 09
+      TextAsset 'Process18101Guide1' (151,072 bytes) as utf8 at offset 1463
+      text: ..............(A......1.jiaocheng_zhishi2.jiaocheng_luxian_link......2.137..Play_VO_Guide_Layla_11P.....m_label_shoot.27000..............Y.....H...*....H.....y.....Y.T.....wW......
+            hex : 61 79 5f 56 4f 5f 47 75 69 64 65 5f 4c 61 79 6c 61 5f 31 31 50 00 00 00
+   'Eudora': in 35 object(s)
+      TextAsset 'GuideAnimationEudora' (9,928 bytes) as utf8 at offset 18
+      text: ....GuideAnimationEudora.&..<!--...........................................................................i
+            hex : 69 64 65 41 6e 69 6d 61 74 69 6f 6e 45 75 64 6f 72 61 ab 26 00 00 3c 21
+      TextAsset 'RoleNameEN' (59,504 bytes) as utf8 at offset 7163
+      text: .........Esther..........Etaqua..........Eteocles..........Ethel..........Ettore..........Eudora..........Eurynome..........Eva..........Evan..........Eve..........Evelyn..........
+            hex : 72 65 2e 01 00 00 00 c6 01 00 00 07 45 75 64 6f 72 61 2e 01 00 00 00 c7
+      TextAsset 'GuideAnimationHigh121' (13,912 bytes) as utf8 at offset 619
+      text: ="red_WizardSoldier_guide" iCacheNum="2"/>..    <SResourceCache iId="4" sName="GuideCameraEudora" iCacheNum="1"/>...<SResourceCache iId="5" sName="GuideCameraHeroEnter" iCacheNum="
+            hex : 22 47 75 69 64 65 43 61 6d 65 72 61 45 75 64 6f 72 61 22 20 69 43 61 63
+   'Miya': in 33 object(s)
+      TextAsset 'GuideEntity21801' (6,828 bytes) as utf8 at offset 1964
+      text: ="0" fSizeY="0" fBornAngle="135" iLevel="0" iAutoUpSkill="0" />..    <SGuideEntity sGuid="MiyaFirstMoveEnd" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" 
+            hex : 74 69 74 79 20 73 47 75 69 64 3d 22 4d 69 79 61 46 69 72 73 74 4d 6f 76
+      TextAsset 'Muf_Newbie_TankSupportBasic_Renew_01' (35,896 bytes) as utf8 at offset 32771
+      text: ......8P.......;.......x.....x...........1....................................~.?...FriendMiya2................Az.#......8P.......;.......x... .x...........1.......1...v...1.......
+            hex : 7e 84 3f 0c 00 0b 46 72 69 65 6e 64 4d 69 79 61 32 00 00 00 00 00 00 00
+      TextAsset 'RoleNameEN' (59,504 bytes) as utf8 at offset 14639
+      text: .......Mina..........Minotaur..........Miranda..........Miriam..........Mitchell..........Miya..........Modesto..........Modesty..........Modi..........Moira..........Moises.......
+            hex : 6c 6c 2e 01 00 00 00 a8 03 00 00 05 4d 69 79 61 2e 01 00 00 00 a9 03 00
+   'Franco': in 7 object(s)
+      TextAsset 'RoleNameEN' (59,504 bytes) as utf8 at offset 7714
+      text: ........Ford..........Fournier..........Franca..........Frances..........Francis..........Franco..........Frank..........Fred..........Freda..........Frieda..........Furion........
+            hex : 69 73 2e 01 00 00 00 e9 01 00 00 07 46 72 61 6e 63 6f 2e 01 00 00 00 ea
+      TextAsset 'RoleNameItalian' (76,752 bytes) as utf8 at offset 3372
+      text: .........Floriano.........Fons.........Fonsie.........Fortunato.........Francesco.........Franco.........Frediano.........Fredo.........Fulvio.........Gabriele.........Gaetano.....
+            hex : 73 63 6f 01 00 00 00 ce 00 00 00 06 46 72 61 6e 63 6f 01 00 00 00 cf 00
+      TextAsset 'TestMasterBattlePlan' (203,276 bytes) as utf8 at offset 117274
+      text: 1dd9cab63.jpg....".................................................#N...7...5...K....N....Franco pro..u...>..Z....Odist/face/57070/38/46/1520664638_8_new_3b57a618-b1c6-463e-948b-a3
+            hex : 00 00 4b 01 00 00 84 4e 00 00 00 0c 46 72 61 6e 63 6f 20 70 72 6f 2e 2e
+   'Zilong': in 6 object(s)
+      TextAsset 'Muf_Newbie_WarriorLaning_Renew_01' (32,332 bytes) as utf8 at offset 1687
+      text: .......8P.......;.......x.....x...........1....................................~.?...EnemyZilong2................"u.?......8P.......;.......x.....x.................................
+            hex : 0d 7e 84 3f 0d 00 0c 45 6e 65 6d 79 5a 69 6c 6f 6e 67 32 00 00 00 00 00
+      TextAsset 'UILanguage' (1,224,876 bytes) as utf8 at offset 610588
+      text: urn_Label_Layla1!...#UI_Activity_HeroReturn_Label_Layla2!...#UI_Activity_HeroReturn_Label_Zilong!...'UI_Activity_HeroReturn_Label_ZilongBuff!...$UI_Activity_HeroReturn_Label_Zilong
+            hex : 65 74 75 72 6e 5f 4c 61 62 65 6c 5f 5a 69 6c 6f 6e 67 21 00 00 00 27 55
+      TextAsset 'GuideEntity22001' (7,888 bytes) as utf8 at offset 231
+      text: rg/2001/XMLSchema-instance">..  <AGuideBattleSceneEntitys>..    <SGuideEntity sGuid="EnemyZilong2" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID=
+            hex : 73 47 75 69 64 3d 22 45 6e 65 6d 79 5a 69 6c 6f 6e 67 32 22 20 69 45 6e
+   'Hanabi': in 8 object(s)
+      TextAsset 'RandNameLibrary' (59,716 bytes) as utf8 at offset 11175
+      text: i2.Mos' Tsunami !!.H!...\\^/..............Tosun.......... #509.Yves Shawn~62.Marshmellows.Hanabi.ZhunWooyin................55................*3295.................&26.Patistza.aish
+            hex : 61 72 73 68 6d 65 6c 6c 6f 77 73 06 48 61 6e 61 62 69 0a 5a 68 75 6e 57
+      TextAsset 'CommonWeakGuide1' (105,164 bytes) as utf8 at offset 45560
+      text: /SC_CommonATK0...=..4.5..1005.1006.1007.1008.1009...........................Play_VO_Guide_Hanabi_10S.....m_label_shoot.30563............".[...D.H.....y........y....^.*.......Y.T...
+            hex : 61 79 5f 56 4f 5f 47 75 69 64 65 5f 48 61 6e 61 62 69 5f 31 30 53 00 00
+      TextAsset 'GuideHero40' (57,072 bytes) as utf8 at offset 3747
+      text: .<SMapInfoItem iType="0" sName="ui03_sfx"/>....<SMapInfoItem iType="0" sName="tutorial_LA_Hanabi"/>....<SMapInfoItem iType="0" sName="tutorial"/>....<SMapInfoItem iType="0" sName="
+            hex : 74 75 74 6f 72 69 61 6c 5f 4c 41 5f 48 61 6e 61 62 69 22 2f 3e 0d 0a 09
+   'Tigreal': in 3 object(s)
+      TextAsset 'TestMasterBattlePlan' (203,276 bytes) as utf8 at offset 9045
+      text: f52c0c14118.jpg....)...........v........%....................#N...7...A...K....N....Prime Tigrealp...4.......Ndist/face/57006/16/49/76004916_13_new_e74f1b2e-7132-485e-ab2a-560e45b5
+            hex : 84 4e 00 00 00 0d 50 72 69 6d 65 20 54 69 67 72 65 61 6c 70 00 00 00 34
+      TextAsset 'RoleNamePOR' (77,664 bytes) as utf8 at offset 27121
+      text: .w....Thordin.....x....Thorgas.....y....Tiago.....z....Tiburcio.....{....Ticiano.....|....Tigreal.....}....Tikiwiki.....~....Timon..........Timoteo..........Tim..teo..........Tina.
+            hex : 6e 6f 2e 01 00 00 00 7c 06 00 00 08 54 69 67 72 65 61 6c 2e 01 00 00 00
+      TextAsset 'AllLanguageEN' (5,617,812 bytes) as utf8 at offset 55416
+      text: na can only transform once every <Num4>s and cannot cast skills in the transformed form...Tigreal charges in the target direction, dealing <Num1> [C3Physical Damage] to enemies in 
+            hex : 72 6d 65 64 20 66 6f 72 6d 2e ab 02 54 69 67 72 65 61 6c 20 63 68 61 72
+   'Karina': in 1 object(s)
+      TextAsset 'AllLanguageEN' (5,617,812 bytes) as utf8 at offset 56242
+      text: Alucard launches a whirling slash, dealing <Num1> [C3Physical Damage] to nearby enemies...Karina rapidly rushes toward a target, dealing <Num1> [C1Magic Damage]. ########The CD of 
+            hex : 79 20 65 6e 65 6d 69 65 73 2e b6 01 4b 61 72 69 6e 61 20 72 61 70 69 64
 
 ##### HeroCostume_native.unity3d: NOT DOWNLOADED
