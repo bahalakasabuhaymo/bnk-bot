@@ -53,7 +53,7 @@ HEADERS = {
 }
 FALLBACK_LANGS = ["ar", "es", "id", "ja", "pt", "ru", "th", "tr", "ms", "vi", "ko", "zh", "de", "fr", "en", "tl"]
 ALL_CATEGORIES = ["show", "show_vo", "vo", "sfx", "zzp_sfx", "zzp_vo"]
-MAX_WORKERS = 16
+MAX_WORKERS = int(os.environ.get("BNK_WORKERS", "16"))      # parallel downloads
 
 # bundles fetched from the server (never written to your folders)
 # GameResAlternative sits in the engine folder (as in the original tool).  The
@@ -403,6 +403,11 @@ def ask_skins(label, single=False):
 def _session():
     s = requests.Session()
     s.headers.update(HEADERS)
+    # the default pool keeps only 10 connections, so with 16+ threads most of them were thrown away and
+    # re-opened (a new TLS handshake per file). One pooled connection per worker removes that cost.
+    adapter = requests.adapters.HTTPAdapter(pool_connections=4, pool_maxsize=max(MAX_WORKERS, 8) + 4, max_retries=0)
+    s.mount("https://", adapter)
+    s.mount("http://", adapter)
     return s
 
 
