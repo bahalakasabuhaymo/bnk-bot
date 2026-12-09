@@ -26,10 +26,19 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
+      - name: Restore game-data cache
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/bnk_home/cache
+          key: bnk-cache-${{ inputs.version }}-${{ github.run_id }}
+          restore-keys: |
+            bnk-cache-${{ inputs.version }}-
       - run: pip install -r requirements.txt
       - run: python bot.py job
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          BNK_HOME: /home/runner/bnk_home
+          BNK_WORKERS: "48"
           JOB_HERO: ${{ inputs.hero }}
           JOB_SOURCE: ${{ inputs.source }}
           JOB_TARGETS: ${{ inputs.targets }}
